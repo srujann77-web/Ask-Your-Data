@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: .
+    env_file: .env
+    environment:
+      - DB_PATH=/code/data/app.db
+    ports: ["8000:8000"]
+    volumes: ["./data:/code/data"]
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      - API_URL=http://backend:8000
+    ports: ["8501:8501"]
+    depends_on: [backend]

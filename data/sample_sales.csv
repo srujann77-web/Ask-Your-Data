@@ -1,0 +1,1201 @@
+order_id,order_date,region,category,product,quantity,unit_price,discount,revenue,customer_segment
+10001,2025-04-25,South,Electronics,Laptop,5,55000,0.0,275000.0,Small Business
+10002,2025-01-16,North,Electronics,Laptop,7,55000,0.0,385000.0,Consumer
+10003,2025-04-12,West,Furniture,Bookshelf,1,6000,0.15,5100.0,Consumer
+10004,2025-03-23,West,Clothing,Jeans,5,2200,0.0,11000.0,Corporate
+10005,2025-02-22,North,Stationery,Notebook,4,150,0.05,570.0,Corporate
+10006,2025-05-16,North,Electronics,Smartphone,6,28000,0.15,142800.0,Small Business
+10007,2025-02-10,East,Clothing,Jeans,2,2200,0.1,3960.0,Small Business
+10008,2025-01-24,South,Stationery,Planner,4,650,0.0,2600.0,Corporate
+10009,2025-05-23,West,Electronics,Headphones,2,3500,0.1,6300.0,Small Business
+10010,2025-04-18,East,Stationery,Notebook,6,150,0.05,855.0,Small Business
+10011,2025-08-25,West,Electronics,Headphones,4,3500,0.0,14000.0,Corporate
+10012,2025-04-28,North,Furniture,Bookshelf,6,6000,0.0,36000.0,Corporate
+10013,2025-10-18,East,Clothing,T-Shirt,2,800,0.0,1600.0,Consumer
+10014,2025-05-16,South,Clothing,T-Shirt,8,800,0.0,6400.0,Consumer
+10015,2025-07-24,East,Stationery,Planner,7,650,0.15,3867.5,Consumer
+10016,2025-01-25,North,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+10017,2025-02-02,West,Furniture,Bookshelf,7,6000,0.15,35700.0,Corporate
+10018,2025-01-06,North,Clothing,Jeans,5,2200,0.15,9350.0,Small Business
+10019,2025-05-31,West,Stationery,Planner,6,650,0.0,3900.0,Consumer
+10020,2025-04-02,North,Clothing,Jacket,5,3200,0.15,13600.0,Small Business
+10021,2025-07-11,South,Stationery,Planner,4,650,0.0,2600.0,Small Business
+10022,2025-02-27,East,Electronics,Smartphone,8,28000,0.0,224000.0,Corporate
+10023,2025-02-10,North,Furniture,Office Chair,4,7500,0.15,25500.0,Small Business
+10024,2025-12-04,West,Clothing,Jacket,3,3200,0.0,9600.0,Small Business
+10025,2025-10-04,South,Furniture,Desk,7,12000,0.0,84000.0,Small Business
+10026,2025-09-22,West,Stationery,Pen Set,6,400,0.1,2160.0,Consumer
+10027,2025-01-11,South,Furniture,Office Chair,2,7500,0.05,14250.0,Small Business
+10028,2025-04-28,North,Furniture,Office Chair,2,7500,0.0,15000.0,Consumer
+10029,2025-12-09,West,Stationery,Notebook,4,150,0.05,570.0,Consumer
+10030,2025-08-31,West,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+10031,2025-08-05,West,Electronics,Laptop,7,55000,0.05,365750.0,Corporate
+10032,2025-06-23,North,Electronics,Laptop,1,55000,0.1,49500.0,Consumer
+10033,2025-08-05,South,Furniture,Office Chair,8,7500,0.0,60000.0,Corporate
+10034,2025-10-09,North,Clothing,Jacket,2,3200,0.1,5760.0,Consumer
+10035,2025-07-28,West,Electronics,Laptop,4,55000,0.0,220000.0,Corporate
+10036,2025-07-14,North,Furniture,Desk,1,12000,0.0,12000.0,Corporate
+10037,2025-12-23,West,Stationery,Pen Set,5,400,0.1,1800.0,Consumer
+10038,2025-10-24,North,Furniture,Desk,4,12000,0.0,48000.0,Small Business
+10039,2025-09-02,South,Stationery,Notebook,1,150,0.15,127.5,Consumer
+10040,2025-02-04,South,Electronics,Headphones,2,3500,0.15,5950.0,Corporate
+10041,2025-02-11,West,Electronics,Headphones,1,3500,0.15,2975.0,Small Business
+10042,2025-05-03,East,Stationery,Pen Set,4,400,0.05,1520.0,Corporate
+10043,2025-06-11,North,Furniture,Bookshelf,5,6000,0.1,27000.0,Consumer
+10044,2025-10-03,South,Clothing,Jeans,2,2200,0.0,4400.0,Small Business
+10045,2025-05-06,East,Stationery,Notebook,6,150,0.0,900.0,Corporate
+10046,2025-12-01,North,Furniture,Desk,5,12000,0.15,51000.0,Small Business
+10047,2025-05-16,North,Stationery,Planner,2,650,0.0,1300.0,Consumer
+10048,2025-04-18,East,Furniture,Desk,5,12000,0.15,51000.0,Consumer
+10049,2025-01-27,North,Stationery,Planner,8,650,0.05,4940.0,Small Business
+10050,2025-06-20,South,Clothing,T-Shirt,1,800,0.0,800.0,Small Business
+10051,2025-12-28,West,Stationery,Notebook,8,150,0.15,1020.0,Small Business
+10052,2025-10-07,North,Electronics,Laptop,2,55000,0.0,110000.0,Corporate
+10053,2025-06-07,East,Furniture,Desk,3,12000,0.0,36000.0,Consumer
+10054,2025-07-01,West,Stationery,Notebook,4,150,0.0,600.0,Small Business
+10055,2025-07-31,North,Furniture,Office Chair,3,7500,0.0,22500.0,Consumer
+10056,2025-03-23,North,Stationery,Pen Set,4,400,0.05,1520.0,Corporate
+10057,2025-08-24,East,Electronics,Smartwatch,4,9000,0.0,36000.0,Corporate
+10058,2025-07-24,East,Furniture,Office Chair,1,7500,0.0,7500.0,Corporate
+10059,2025-07-24,East,Electronics,Smartphone,6,28000,0.15,142800.0,Consumer
+10060,2025-05-16,North,Electronics,Smartphone,3,28000,0.15,71400.0,Consumer
+10061,2025-11-07,North,Clothing,T-Shirt,6,800,0.1,4320.0,Corporate
+10062,2025-01-01,South,Furniture,Desk,1,12000,0.1,10800.0,Corporate
+10063,2025-06-10,North,Clothing,Jacket,6,3200,0.15,16320.0,Small Business
+10064,2025-06-17,West,Stationery,Planner,5,650,0.1,2925.0,Small Business
+10065,2025-08-04,West,Stationery,Planner,3,650,0.0,1950.0,Small Business
+10066,2025-10-08,North,Furniture,Bookshelf,5,6000,0.1,27000.0,Corporate
+10067,2025-11-07,East,Stationery,Notebook,7,150,0.15,892.5,Corporate
+10068,2025-08-31,South,Clothing,T-Shirt,4,800,0.15,2720.0,Small Business
+10069,2025-05-01,East,Electronics,Smartphone,6,28000,0.0,168000.0,Consumer
+10070,2025-05-06,West,Furniture,Office Chair,1,7500,0.0,7500.0,Small Business
+10071,2025-04-10,West,Electronics,Smartwatch,7,9000,0.15,53550.0,Corporate
+10072,2025-02-24,West,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+10073,2025-10-13,South,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+10074,2025-10-14,East,Clothing,Jacket,8,3200,0.15,21760.0,Corporate
+10075,2025-09-01,West,Clothing,Jeans,8,2200,0.0,17600.0,Corporate
+10076,2025-09-06,South,Furniture,Bookshelf,5,6000,0.15,25500.0,Corporate
+10077,2025-05-20,East,Clothing,Jacket,5,3200,0.0,16000.0,Corporate
+10078,2025-07-16,South,Electronics,Headphones,3,3500,0.0,10500.0,Small Business
+10079,2025-06-19,West,Furniture,Office Chair,7,7500,0.1,47250.0,Corporate
+10080,2025-10-27,North,Electronics,Headphones,7,3500,0.1,22050.0,Small Business
+10081,2025-06-02,West,Clothing,T-Shirt,1,800,0.05,760.0,Corporate
+10082,2025-08-12,West,Furniture,Desk,4,12000,0.05,45600.0,Consumer
+10083,2025-08-28,South,Clothing,T-Shirt,7,800,0.0,5600.0,Small Business
+10084,2025-11-26,West,Electronics,Smartwatch,1,9000,0.0,9000.0,Consumer
+10085,2025-07-14,East,Clothing,Jacket,1,3200,0.05,3040.0,Consumer
+10086,2025-05-23,West,Clothing,T-Shirt,6,800,0.1,4320.0,Corporate
+10087,2025-01-27,East,Electronics,Smartwatch,1,9000,0.15,7650.0,Consumer
+10088,2025-04-13,North,Electronics,Laptop,1,55000,0.0,55000.0,Small Business
+10089,2025-12-09,North,Furniture,Office Chair,3,7500,0.1,20250.0,Small Business
+10090,2025-03-27,North,Furniture,Desk,5,12000,0.05,57000.0,Consumer
+10091,2025-10-22,West,Stationery,Notebook,1,150,0.05,142.5,Corporate
+10092,2025-12-23,East,Furniture,Office Chair,4,7500,0.0,30000.0,Small Business
+10093,2025-08-08,East,Electronics,Laptop,6,55000,0.15,280500.0,Consumer
+10094,2025-02-24,West,Stationery,Notebook,7,150,0.1,945.0,Corporate
+10095,2025-04-01,East,Clothing,Jeans,3,2200,0.1,5940.0,Small Business
+10096,2025-05-18,East,Clothing,T-Shirt,7,800,0.15,4760.0,Consumer
+10097,2025-08-26,West,Electronics,Smartphone,8,28000,0.0,224000.0,Corporate
+10098,2025-09-07,South,Electronics,Smartwatch,6,9000,0.0,54000.0,Corporate
+10099,2025-12-26,East,Stationery,Pen Set,5,400,0.15,1700.0,Small Business
+10100,2025-07-28,West,Electronics,Headphones,2,3500,0.0,7000.0,Small Business
+10101,2025-08-18,North,Furniture,Bookshelf,8,6000,0.1,43200.0,Consumer
+10102,2025-06-06,East,Stationery,Notebook,7,150,0.0,1050.0,Corporate
+10103,2025-12-26,West,Stationery,Pen Set,6,400,0.05,2280.0,Corporate
+10104,2025-04-09,East,Stationery,Pen Set,4,400,0.0,1600.0,Consumer
+10105,2025-05-22,East,Furniture,Office Chair,4,7500,0.1,27000.0,Consumer
+10106,2025-04-02,East,Furniture,Desk,4,12000,0.05,45600.0,Consumer
+10107,2025-10-11,East,Furniture,Desk,1,12000,0.0,12000.0,Small Business
+10108,2025-01-07,East,Furniture,Bookshelf,8,6000,0.0,48000.0,Corporate
+10109,2025-01-27,East,Clothing,T-Shirt,6,800,0.0,4800.0,Corporate
+10110,2025-02-07,North,Electronics,Laptop,7,55000,0.1,346500.0,Consumer
+10111,2025-05-08,North,Furniture,Bookshelf,5,6000,0.0,30000.0,Small Business
+10112,2025-07-14,West,Clothing,Jeans,4,2200,0.15,7480.0,Corporate
+10113,2025-10-19,North,Stationery,Planner,7,650,0.05,4322.5,Small Business
+10114,2025-12-05,North,Electronics,Headphones,4,3500,0.05,13300.0,Consumer
+10115,2025-01-02,West,Furniture,Office Chair,2,7500,0.0,15000.0,Corporate
+10116,2025-05-28,East,Clothing,T-Shirt,1,800,0.0,800.0,Small Business
+10117,2025-11-17,South,Clothing,Jacket,4,3200,0.05,12160.0,Corporate
+10118,2025-03-14,North,Electronics,Headphones,3,3500,0.05,9975.0,Consumer
+10119,2025-03-05,West,Furniture,Desk,5,12000,0.1,54000.0,Small Business
+10120,2025-09-14,West,Stationery,Planner,7,650,0.05,4322.5,Corporate
+10121,2025-11-06,East,Electronics,Laptop,7,55000,0.05,365750.0,Consumer
+10122,2025-10-23,North,Electronics,Headphones,1,3500,0.05,3325.0,Consumer
+10123,2025-04-03,West,Clothing,Jeans,8,2200,0.05,16720.0,Small Business
+10124,2025-07-29,East,Clothing,Jacket,8,3200,0.05,24320.0,Corporate
+10125,2025-12-22,West,Electronics,Headphones,6,3500,0.1,18900.0,Corporate
+10126,2025-02-15,East,Clothing,Jeans,1,2200,0.1,1980.0,Corporate
+10127,2025-01-01,West,Stationery,Notebook,7,150,0.15,892.5,Corporate
+10128,2025-09-13,West,Electronics,Headphones,6,3500,0.15,17850.0,Consumer
+10129,2025-08-13,West,Furniture,Desk,3,12000,0.05,34200.0,Consumer
+10130,2025-10-10,North,Electronics,Headphones,3,3500,0.05,9975.0,Small Business
+10131,2025-08-25,North,Clothing,Jacket,4,3200,0.0,12800.0,Small Business
+10132,2025-12-28,East,Furniture,Desk,5,12000,0.15,51000.0,Corporate
+10133,2025-10-10,South,Clothing,T-Shirt,4,800,0.1,2880.0,Corporate
+10134,2025-05-22,West,Furniture,Bookshelf,3,6000,0.0,18000.0,Corporate
+10135,2025-10-28,West,Stationery,Notebook,5,150,0.05,712.5,Consumer
+10136,2025-06-20,West,Clothing,Jeans,8,2200,0.05,16720.0,Corporate
+10137,2025-07-16,South,Stationery,Notebook,4,150,0.15,510.0,Corporate
+10138,2025-07-17,South,Electronics,Smartphone,8,28000,0.1,201600.0,Corporate
+10139,2025-08-14,North,Electronics,Headphones,6,3500,0.0,21000.0,Small Business
+10140,2025-12-02,South,Clothing,Jacket,3,3200,0.1,8640.0,Consumer
+10141,2025-12-21,West,Clothing,T-Shirt,6,800,0.15,4080.0,Small Business
+10142,2025-11-17,West,Electronics,Smartphone,7,28000,0.05,186200.0,Small Business
+10143,2025-04-27,North,Electronics,Laptop,4,55000,0.05,209000.0,Corporate
+10144,2025-12-22,East,Electronics,Laptop,8,55000,0.0,440000.0,Consumer
+10145,2025-07-03,East,Electronics,Smartphone,1,28000,0.05,26600.0,Corporate
+10146,2025-12-16,South,Furniture,Office Chair,7,7500,0.15,44625.0,Consumer
+10147,2025-12-16,South,Furniture,Office Chair,7,7500,0.15,44625.0,Corporate
+10148,2025-08-24,East,Furniture,Office Chair,8,7500,0.05,57000.0,Small Business
+10149,2025-03-22,North,Electronics,Smartwatch,5,9000,0.15,38250.0,Corporate
+10150,2025-12-20,East,Stationery,Planner,5,650,0.1,2925.0,Corporate
+10151,2025-02-24,South,Stationery,Notebook,7,150,0.1,945.0,Corporate
+10152,2025-01-12,West,Stationery,Planner,5,650,0.05,3087.5,Corporate
+10153,2025-04-28,East,Electronics,Laptop,8,55000,0.05,418000.0,Consumer
+10154,2025-11-18,North,Furniture,Bookshelf,5,6000,0.0,30000.0,Small Business
+10155,2025-10-24,East,Electronics,Smartphone,8,28000,0.0,224000.0,Small Business
+10156,2025-08-01,South,Furniture,Office Chair,5,7500,0.05,35625.0,Consumer
+10157,2025-09-14,East,Furniture,Bookshelf,6,6000,0.15,30600.0,Consumer
+10158,2025-02-28,West,Stationery,Pen Set,5,400,0.05,1900.0,Consumer
+10159,2025-07-07,North,Furniture,Office Chair,7,7500,0.15,44625.0,Corporate
+10160,2025-07-08,East,Electronics,Smartphone,2,28000,0.1,50400.0,Small Business
+10161,2025-12-12,South,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10162,2025-11-22,West,Electronics,Smartphone,4,28000,0.0,112000.0,Small Business
+10163,2025-03-13,North,Stationery,Planner,7,650,0.0,4550.0,Consumer
+10164,2025-05-01,South,Stationery,Pen Set,2,400,0.0,800.0,Corporate
+10165,2025-03-21,West,Clothing,T-Shirt,7,800,0.15,4760.0,Small Business
+10166,2025-01-17,East,Electronics,Smartwatch,7,9000,0.05,59850.0,Consumer
+10167,2025-02-20,East,Clothing,T-Shirt,4,800,0.05,3040.0,Small Business
+10168,2025-04-08,North,Stationery,Notebook,7,150,0.05,997.5,Corporate
+10169,2025-06-20,South,Electronics,Headphones,1,3500,0.0,3500.0,Consumer
+10170,2025-04-21,South,Furniture,Office Chair,4,7500,0.15,25500.0,Corporate
+10171,2025-03-16,South,Furniture,Bookshelf,1,6000,0.05,5700.0,Small Business
+10172,2025-03-09,North,Stationery,Notebook,2,150,0.0,300.0,Corporate
+10173,2025-03-31,East,Furniture,Bookshelf,6,6000,0.0,36000.0,Consumer
+10174,2025-02-28,North,Furniture,Bookshelf,7,6000,0.15,35700.0,Corporate
+10175,2025-09-15,South,Clothing,T-Shirt,2,800,0.1,1440.0,Small Business
+10176,2025-02-01,West,Electronics,Smartphone,8,28000,0.0,224000.0,Corporate
+10177,2025-12-31,West,Clothing,Jeans,2,2200,0.1,3960.0,Consumer
+10178,2025-03-06,East,Electronics,Smartphone,3,28000,0.0,84000.0,Small Business
+10179,2025-09-16,West,Stationery,Pen Set,5,400,0.1,1800.0,Consumer
+10180,2025-04-27,West,Electronics,Headphones,7,3500,0.1,22050.0,Corporate
+10181,2025-06-10,West,Clothing,T-Shirt,7,800,0.0,5600.0,Corporate
+10182,2025-02-04,North,Stationery,Pen Set,3,400,0.1,1080.0,Consumer
+10183,2025-03-08,North,Electronics,Smartwatch,2,9000,0.05,17100.0,Small Business
+10184,2025-07-01,West,Stationery,Planner,2,650,0.1,1170.0,Small Business
+10185,2025-02-23,South,Electronics,Smartphone,5,28000,0.05,133000.0,Consumer
+10186,2025-10-12,East,Clothing,Jacket,2,3200,0.05,6080.0,Consumer
+10187,2025-10-15,North,Stationery,Planner,4,650,0.1,2340.0,Small Business
+10188,2025-12-26,East,Stationery,Notebook,3,150,0.05,427.5,Corporate
+10189,2025-10-17,West,Stationery,Notebook,3,150,0.0,450.0,Consumer
+10190,2025-09-29,South,Furniture,Bookshelf,1,6000,0.0,6000.0,Corporate
+10191,2025-07-09,East,Clothing,T-Shirt,6,800,0.0,4800.0,Small Business
+10192,2025-03-21,South,Stationery,Planner,2,650,0.0,1300.0,Small Business
+10193,2025-12-05,West,Electronics,Laptop,5,55000,0.1,247500.0,Corporate
+10194,2025-09-20,North,Clothing,T-Shirt,5,800,0.0,4000.0,Corporate
+10195,2025-09-07,East,Clothing,Jacket,5,3200,0.15,13600.0,Consumer
+10196,2025-04-15,East,Furniture,Desk,1,12000,0.0,12000.0,Consumer
+10197,2025-03-03,North,Furniture,Desk,5,12000,0.05,57000.0,Corporate
+10198,2025-09-30,South,Clothing,Jacket,3,3200,0.1,8640.0,Small Business
+10199,2025-08-12,North,Stationery,Notebook,7,150,0.0,1050.0,Corporate
+10200,2025-07-27,West,Electronics,Smartphone,7,28000,0.15,166600.0,Corporate
+10201,2025-03-29,West,Electronics,Smartwatch,1,9000,0.05,8550.0,Small Business
+10202,2025-05-05,West,Stationery,Notebook,7,150,0.0,1050.0,Small Business
+10203,2025-06-08,East,Clothing,Jeans,2,2200,0.1,3960.0,Consumer
+10204,2025-11-21,North,Stationery,Notebook,2,150,0.15,255.0,Small Business
+10205,2025-05-01,North,Furniture,Desk,6,12000,0.0,72000.0,Consumer
+10206,2025-03-20,North,Stationery,Notebook,3,150,0.15,382.5,Consumer
+10207,2025-11-26,East,Clothing,T-Shirt,8,800,0.15,5440.0,Small Business
+10208,2025-08-29,West,Stationery,Notebook,8,150,0.0,1200.0,Small Business
+10209,2025-09-17,North,Stationery,Pen Set,1,400,0.05,380.0,Corporate
+10210,2025-07-08,East,Clothing,T-Shirt,1,800,0.0,800.0,Consumer
+10211,2025-10-11,North,Electronics,Smartwatch,8,9000,0.15,61200.0,Corporate
+10212,2025-03-19,North,Furniture,Desk,8,12000,0.15,81600.0,Corporate
+10213,2025-11-27,South,Electronics,Smartphone,2,28000,0.15,47600.0,Consumer
+10214,2025-09-26,South,Furniture,Bookshelf,8,6000,0.1,43200.0,Corporate
+10215,2025-06-23,North,Stationery,Pen Set,7,400,0.1,2520.0,Small Business
+10216,2025-10-13,West,Stationery,Notebook,6,150,0.0,900.0,Corporate
+10217,2025-02-11,South,Stationery,Planner,3,650,0.05,1852.5,Corporate
+10218,2025-11-01,North,Stationery,Planner,7,650,0.0,4550.0,Corporate
+10219,2025-12-10,North,Clothing,Jeans,6,2200,0.0,13200.0,Small Business
+10220,2025-07-05,East,Clothing,Jeans,6,2200,0.0,13200.0,Consumer
+10221,2025-04-26,South,Furniture,Desk,8,12000,0.0,96000.0,Consumer
+10222,2025-10-04,North,Electronics,Smartphone,2,28000,0.15,47600.0,Small Business
+10223,2025-07-12,South,Stationery,Planner,3,650,0.15,1657.5,Consumer
+10224,2025-01-23,West,Furniture,Bookshelf,3,6000,0.1,16200.0,Corporate
+10225,2025-04-30,South,Furniture,Desk,5,12000,0.1,54000.0,Corporate
+10226,2025-08-14,West,Clothing,Jacket,6,3200,0.15,16320.0,Corporate
+10227,2025-04-13,South,Clothing,Jeans,7,2200,0.0,15400.0,Corporate
+10228,2025-02-22,North,Electronics,Smartwatch,6,9000,0.15,45900.0,Corporate
+10229,2025-09-20,South,Electronics,Headphones,5,3500,0.1,15750.0,Corporate
+10230,2025-01-14,West,Electronics,Headphones,8,3500,0.05,26600.0,Consumer
+10231,2025-07-17,North,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10232,2025-11-29,East,Furniture,Office Chair,6,7500,0.0,45000.0,Consumer
+10233,2025-12-23,South,Furniture,Office Chair,5,7500,0.1,33750.0,Small Business
+10234,2025-01-10,East,Clothing,T-Shirt,1,800,0.0,800.0,Consumer
+10235,2025-05-28,South,Furniture,Bookshelf,7,6000,0.0,42000.0,Corporate
+10236,2025-11-24,West,Electronics,Laptop,4,55000,0.1,198000.0,Consumer
+10237,2025-10-22,South,Electronics,Smartwatch,1,9000,0.15,7650.0,Small Business
+10238,2025-11-11,East,Furniture,Desk,7,12000,0.0,84000.0,Consumer
+10239,2025-07-04,North,Clothing,Jacket,2,3200,0.15,5440.0,Small Business
+10240,2025-11-22,West,Electronics,Smartwatch,8,9000,0.0,72000.0,Corporate
+10241,2025-02-04,East,Stationery,Planner,1,650,0.05,617.5,Consumer
+10242,2025-06-30,East,Electronics,Smartphone,3,28000,0.0,84000.0,Small Business
+10243,2025-11-20,South,Furniture,Bookshelf,8,6000,0.1,43200.0,Consumer
+10244,2025-04-14,North,Electronics,Smartwatch,1,9000,0.05,8550.0,Consumer
+10245,2025-07-23,West,Electronics,Smartphone,5,28000,0.15,119000.0,Corporate
+10246,2025-01-25,East,Electronics,Headphones,5,3500,0.05,16625.0,Corporate
+10247,2025-08-14,West,Electronics,Smartphone,7,28000,0.1,176400.0,Corporate
+10248,2025-09-23,East,Furniture,Desk,8,12000,0.05,91200.0,Consumer
+10249,2025-04-03,East,Clothing,Jacket,7,3200,0.15,19040.0,Corporate
+10250,2025-06-06,West,Electronics,Laptop,6,55000,0.05,313500.0,Small Business
+10251,2025-08-17,North,Clothing,Jacket,8,3200,0.05,24320.0,Small Business
+10252,2025-11-24,North,Stationery,Planner,7,650,0.05,4322.5,Consumer
+10253,2025-03-15,West,Clothing,T-Shirt,3,800,0.0,2400.0,Consumer
+10254,2025-07-05,West,Furniture,Office Chair,4,7500,0.05,28500.0,Small Business
+10255,2025-07-10,West,Electronics,Headphones,8,3500,0.05,26600.0,Consumer
+10256,2025-06-10,East,Furniture,Bookshelf,6,6000,0.1,32400.0,Consumer
+10257,2025-09-23,West,Electronics,Laptop,3,55000,0.1,148500.0,Small Business
+10258,2025-04-20,East,Electronics,Smartphone,5,28000,0.1,126000.0,Small Business
+10259,2025-02-07,West,Clothing,Jacket,2,3200,0.0,6400.0,Consumer
+10260,2025-12-30,North,Clothing,Jacket,6,3200,0.05,18240.0,Small Business
+10261,2025-07-05,South,Stationery,Pen Set,3,400,0.0,1200.0,Consumer
+10262,2025-01-14,East,Furniture,Office Chair,4,7500,0.1,27000.0,Small Business
+10263,2025-02-14,North,Stationery,Pen Set,3,400,0.15,1020.0,Corporate
+10264,2025-07-30,West,Clothing,Jeans,8,2200,0.15,14960.0,Small Business
+10265,2025-08-19,West,Electronics,Headphones,6,3500,0.0,21000.0,Small Business
+10266,2025-08-10,North,Stationery,Notebook,3,150,0.0,450.0,Consumer
+10267,2025-06-15,South,Furniture,Desk,3,12000,0.0,36000.0,Corporate
+10268,2025-11-22,East,Stationery,Notebook,5,150,0.0,750.0,Consumer
+10269,2025-11-25,South,Stationery,Planner,2,650,0.15,1105.0,Small Business
+10270,2025-01-22,North,Furniture,Office Chair,6,7500,0.15,38250.0,Consumer
+10271,2025-08-02,North,Electronics,Smartphone,4,28000,0.15,95200.0,Corporate
+10272,2025-05-06,West,Stationery,Planner,5,650,0.1,2925.0,Corporate
+10273,2025-08-14,West,Clothing,Jacket,1,3200,0.0,3200.0,Corporate
+10274,2025-03-15,East,Clothing,Jacket,6,3200,0.15,16320.0,Small Business
+10275,2025-03-08,East,Stationery,Planner,6,650,0.1,3510.0,Small Business
+10276,2025-03-04,East,Electronics,Smartphone,4,28000,0.1,100800.0,Corporate
+10277,2025-05-29,West,Furniture,Office Chair,2,7500,0.0,15000.0,Small Business
+10278,2025-10-23,East,Clothing,Jacket,3,3200,0.05,9120.0,Consumer
+10279,2025-06-07,West,Furniture,Desk,8,12000,0.1,86400.0,Consumer
+10280,2025-04-21,East,Electronics,Smartwatch,8,9000,0.0,72000.0,Consumer
+10281,2025-12-01,West,Electronics,Smartphone,8,28000,0.15,190400.0,Corporate
+10282,2025-05-16,East,Electronics,Laptop,7,55000,0.0,385000.0,Corporate
+10283,2025-10-19,South,Stationery,Notebook,7,150,0.0,1050.0,Corporate
+10284,2025-08-19,East,Stationery,Notebook,7,150,0.15,892.5,Small Business
+10285,2025-07-11,East,Electronics,Headphones,2,3500,0.1,6300.0,Small Business
+10286,2025-09-18,West,Stationery,Notebook,4,150,0.15,510.0,Small Business
+10287,2025-06-20,West,Electronics,Laptop,1,55000,0.0,55000.0,Small Business
+10288,2025-11-10,East,Clothing,Jacket,3,3200,0.05,9120.0,Consumer
+10289,2025-06-22,West,Clothing,Jeans,5,2200,0.15,9350.0,Small Business
+10290,2025-06-19,North,Stationery,Pen Set,1,400,0.05,380.0,Corporate
+10291,2025-08-31,East,Stationery,Planner,1,650,0.15,552.5,Small Business
+10292,2025-09-03,South,Furniture,Bookshelf,1,6000,0.15,5100.0,Small Business
+10293,2025-10-21,North,Clothing,Jacket,4,3200,0.0,12800.0,Consumer
+10294,2025-03-19,West,Electronics,Smartwatch,6,9000,0.1,48600.0,Small Business
+10295,2025-12-28,South,Furniture,Desk,8,12000,0.0,96000.0,Small Business
+10296,2025-09-27,West,Furniture,Bookshelf,6,6000,0.1,32400.0,Corporate
+10297,2025-07-01,East,Furniture,Desk,6,12000,0.15,61200.0,Small Business
+10298,2025-10-13,East,Clothing,Jacket,4,3200,0.05,12160.0,Consumer
+10299,2025-06-12,West,Stationery,Pen Set,4,400,0.1,1440.0,Corporate
+10300,2025-12-13,West,Stationery,Pen Set,2,400,0.15,680.0,Corporate
+10301,2025-05-28,North,Stationery,Notebook,5,150,0.0,750.0,Corporate
+10302,2025-04-20,South,Clothing,Jeans,5,2200,0.1,9900.0,Small Business
+10303,2025-02-25,South,Stationery,Planner,5,650,0.0,3250.0,Consumer
+10304,2025-02-21,West,Electronics,Headphones,4,3500,0.0,14000.0,Corporate
+10305,2025-10-09,South,Clothing,Jacket,3,3200,0.0,9600.0,Corporate
+10306,2025-06-14,East,Clothing,T-Shirt,4,800,0.05,3040.0,Small Business
+10307,2025-01-20,South,Electronics,Laptop,4,55000,0.15,187000.0,Corporate
+10308,2025-04-06,East,Furniture,Office Chair,7,7500,0.1,47250.0,Consumer
+10309,2025-05-26,West,Electronics,Smartphone,2,28000,0.05,53200.0,Small Business
+10310,2025-04-09,North,Clothing,Jacket,8,3200,0.05,24320.0,Corporate
+10311,2025-04-06,North,Furniture,Bookshelf,8,6000,0.05,45600.0,Small Business
+10312,2025-11-09,West,Stationery,Pen Set,4,400,0.0,1600.0,Corporate
+10313,2025-04-05,South,Stationery,Notebook,7,150,0.0,1050.0,Corporate
+10314,2025-07-16,South,Stationery,Notebook,1,150,0.05,142.5,Corporate
+10315,2025-10-21,North,Stationery,Pen Set,5,400,0.15,1700.0,Corporate
+10316,2025-12-08,North,Stationery,Planner,4,650,0.0,2600.0,Corporate
+10317,2025-12-27,East,Stationery,Notebook,7,150,0.15,892.5,Small Business
+10318,2025-04-24,South,Electronics,Smartphone,6,28000,0.15,142800.0,Consumer
+10319,2025-07-11,West,Clothing,Jacket,8,3200,0.15,21760.0,Small Business
+10320,2025-12-15,North,Clothing,Jeans,4,2200,0.0,8800.0,Small Business
+10321,2025-10-16,North,Clothing,Jeans,6,2200,0.0,13200.0,Consumer
+10322,2025-06-17,West,Furniture,Bookshelf,3,6000,0.0,18000.0,Consumer
+10323,2025-09-19,West,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+10324,2025-10-16,North,Clothing,Jacket,7,3200,0.1,20160.0,Small Business
+10325,2025-07-22,East,Clothing,Jeans,5,2200,0.0,11000.0,Consumer
+10326,2025-08-05,East,Furniture,Bookshelf,2,6000,0.0,12000.0,Small Business
+10327,2025-01-17,East,Electronics,Laptop,2,55000,0.1,99000.0,Corporate
+10328,2025-07-15,West,Furniture,Office Chair,7,7500,0.05,49875.0,Corporate
+10329,2025-03-02,South,Clothing,Jacket,3,3200,0.05,9120.0,Small Business
+10330,2025-01-02,North,Clothing,Jeans,3,2200,0.0,6600.0,Corporate
+10331,2025-07-14,South,Clothing,Jeans,7,2200,0.15,13090.0,Consumer
+10332,2025-04-07,North,Clothing,T-Shirt,3,800,0.05,2280.0,Consumer
+10333,2025-04-16,North,Clothing,Jeans,1,2200,0.0,2200.0,Consumer
+10334,2025-01-23,West,Electronics,Smartwatch,1,9000,0.0,9000.0,Corporate
+10335,2025-03-13,East,Furniture,Bookshelf,4,6000,0.0,24000.0,Consumer
+10336,2025-06-04,South,Stationery,Planner,6,650,0.0,3900.0,Small Business
+10337,2025-02-01,South,Furniture,Desk,5,12000,0.05,57000.0,Small Business
+10338,2025-06-26,West,Clothing,Jeans,8,2200,0.0,17600.0,Small Business
+10339,2025-03-18,East,Stationery,Planner,7,650,0.1,4095.0,Corporate
+10340,2025-04-26,East,Furniture,Bookshelf,8,6000,0.0,48000.0,Small Business
+10341,2025-07-31,West,Furniture,Desk,1,12000,0.15,10200.0,Small Business
+10342,2025-04-15,East,Furniture,Desk,4,12000,0.05,45600.0,Small Business
+10343,2025-10-02,South,Electronics,Smartwatch,6,9000,0.0,54000.0,Consumer
+10344,2025-04-07,South,Stationery,Pen Set,1,400,0.0,400.0,Corporate
+10345,2025-04-19,South,Furniture,Desk,5,12000,0.0,60000.0,Small Business
+10346,2025-12-27,South,Electronics,Smartwatch,4,9000,0.15,30600.0,Corporate
+10347,2025-07-14,West,Furniture,Bookshelf,6,6000,0.05,34200.0,Small Business
+10348,2025-09-20,West,Stationery,Pen Set,5,400,0.05,1900.0,Corporate
+10349,2025-07-09,East,Electronics,Smartwatch,6,9000,0.0,54000.0,Corporate
+10350,2025-05-14,West,Electronics,Headphones,3,3500,0.0,10500.0,Corporate
+10351,2025-07-14,South,Furniture,Office Chair,6,7500,0.0,45000.0,Corporate
+10352,2025-08-24,South,Stationery,Pen Set,8,400,0.1,2880.0,Small Business
+10353,2025-09-08,South,Stationery,Notebook,3,150,0.15,382.5,Small Business
+10354,2025-01-04,West,Electronics,Laptop,2,55000,0.0,110000.0,Consumer
+10355,2025-04-22,West,Furniture,Office Chair,3,7500,0.0,22500.0,Corporate
+10356,2025-01-04,West,Electronics,Smartwatch,8,9000,0.0,72000.0,Consumer
+10357,2025-09-15,West,Electronics,Smartphone,5,28000,0.0,140000.0,Consumer
+10358,2025-04-09,East,Electronics,Laptop,3,55000,0.0,165000.0,Corporate
+10359,2025-07-27,West,Stationery,Pen Set,2,400,0.05,760.0,Small Business
+10360,2025-12-17,North,Furniture,Bookshelf,4,6000,0.05,22800.0,Small Business
+10361,2025-07-13,West,Electronics,Laptop,7,55000,0.1,346500.0,Consumer
+10362,2025-08-11,East,Electronics,Headphones,2,3500,0.1,6300.0,Small Business
+10363,2025-12-21,West,Electronics,Laptop,4,55000,0.0,220000.0,Corporate
+10364,2025-10-16,North,Electronics,Laptop,5,55000,0.15,233750.0,Consumer
+10365,2025-03-15,West,Stationery,Notebook,4,150,0.15,510.0,Consumer
+10366,2025-07-19,East,Stationery,Notebook,4,150,0.15,510.0,Corporate
+10367,2025-06-27,North,Furniture,Bookshelf,2,6000,0.15,10200.0,Consumer
+10368,2025-11-06,West,Clothing,Jacket,2,3200,0.05,6080.0,Corporate
+10369,2025-04-27,East,Electronics,Smartphone,8,28000,0.1,201600.0,Small Business
+10370,2025-12-05,West,Clothing,T-Shirt,3,800,0.15,2040.0,Consumer
+10371,2025-05-18,South,Stationery,Notebook,2,150,0.0,300.0,Corporate
+10372,2025-07-04,North,Furniture,Bookshelf,7,6000,0.05,39900.0,Consumer
+10373,2025-05-19,North,Electronics,Smartphone,8,28000,0.05,212800.0,Consumer
+10374,2025-10-13,West,Electronics,Headphones,7,3500,0.1,22050.0,Consumer
+10375,2025-02-17,East,Electronics,Laptop,6,55000,0.15,280500.0,Corporate
+10376,2025-02-13,South,Electronics,Smartphone,7,28000,0.1,176400.0,Small Business
+10377,2025-03-13,East,Furniture,Bookshelf,7,6000,0.0,42000.0,Corporate
+10378,2025-03-27,West,Stationery,Pen Set,3,400,0.0,1200.0,Corporate
+10379,2025-07-04,East,Clothing,T-Shirt,8,800,0.0,6400.0,Consumer
+10380,2025-02-24,South,Clothing,Jeans,4,2200,0.1,7920.0,Corporate
+10381,2025-07-14,East,Electronics,Smartwatch,6,9000,0.15,45900.0,Corporate
+10382,2025-06-14,South,Stationery,Pen Set,3,400,0.05,1140.0,Corporate
+10383,2025-05-30,West,Stationery,Notebook,7,150,0.05,997.5,Small Business
+10384,2025-07-21,East,Furniture,Desk,7,12000,0.05,79800.0,Consumer
+10385,2025-01-14,West,Furniture,Bookshelf,3,6000,0.15,15300.0,Small Business
+10386,2025-07-29,West,Furniture,Desk,5,12000,0.0,60000.0,Consumer
+10387,2025-08-05,West,Stationery,Notebook,5,150,0.0,750.0,Consumer
+10388,2025-07-25,West,Clothing,Jeans,8,2200,0.15,14960.0,Small Business
+10389,2025-05-08,East,Electronics,Smartphone,2,28000,0.0,56000.0,Consumer
+10390,2025-02-24,North,Electronics,Smartwatch,6,9000,0.1,48600.0,Consumer
+10391,2025-07-11,West,Stationery,Notebook,4,150,0.1,540.0,Corporate
+10392,2025-02-23,East,Furniture,Desk,1,12000,0.1,10800.0,Corporate
+10393,2025-06-09,East,Electronics,Laptop,3,55000,0.05,156750.0,Corporate
+10394,2025-09-01,North,Furniture,Bookshelf,8,6000,0.05,45600.0,Corporate
+10395,2025-01-23,North,Clothing,T-Shirt,2,800,0.05,1520.0,Consumer
+10396,2025-05-05,South,Stationery,Planner,2,650,0.0,1300.0,Small Business
+10397,2025-04-29,West,Furniture,Desk,7,12000,0.1,75600.0,Small Business
+10398,2025-01-15,South,Furniture,Office Chair,7,7500,0.1,47250.0,Corporate
+10399,2025-04-16,East,Clothing,T-Shirt,1,800,0.0,800.0,Small Business
+10400,2025-06-16,South,Electronics,Laptop,3,55000,0.05,156750.0,Corporate
+10401,2025-11-24,East,Electronics,Smartphone,8,28000,0.15,190400.0,Small Business
+10402,2025-02-28,East,Clothing,Jeans,7,2200,0.15,13090.0,Corporate
+10403,2025-11-11,North,Clothing,Jeans,3,2200,0.05,6270.0,Small Business
+10404,2025-06-06,North,Furniture,Desk,2,12000,0.0,24000.0,Consumer
+10405,2025-07-18,West,Stationery,Planner,3,650,0.15,1657.5,Small Business
+10406,2025-04-06,West,Furniture,Bookshelf,7,6000,0.1,37800.0,Small Business
+10407,2025-05-28,South,Furniture,Bookshelf,3,6000,0.1,16200.0,Consumer
+10408,2025-01-05,West,Stationery,Pen Set,1,400,0.05,380.0,Consumer
+10409,2025-12-17,West,Furniture,Desk,8,12000,0.1,86400.0,Corporate
+10410,2025-10-17,North,Clothing,T-Shirt,3,800,0.0,2400.0,Consumer
+10411,2025-10-03,East,Stationery,Notebook,5,150,0.0,750.0,Consumer
+10412,2025-09-19,North,Clothing,Jeans,8,2200,0.15,14960.0,Small Business
+10413,2025-01-22,West,Electronics,Smartphone,6,28000,0.15,142800.0,Small Business
+10414,2025-06-02,North,Furniture,Desk,2,12000,0.0,24000.0,Corporate
+10415,2025-03-02,South,Stationery,Pen Set,2,400,0.1,720.0,Consumer
+10416,2025-11-12,South,Stationery,Planner,7,650,0.0,4550.0,Consumer
+10417,2025-05-24,South,Furniture,Office Chair,6,7500,0.15,38250.0,Corporate
+10418,2025-12-14,North,Stationery,Pen Set,5,400,0.15,1700.0,Consumer
+10419,2025-12-26,South,Clothing,Jacket,5,3200,0.0,16000.0,Consumer
+10420,2025-12-13,West,Furniture,Bookshelf,6,6000,0.0,36000.0,Corporate
+10421,2025-07-12,West,Furniture,Bookshelf,5,6000,0.1,27000.0,Consumer
+10422,2025-08-21,West,Electronics,Smartwatch,5,9000,0.05,42750.0,Corporate
+10423,2025-02-02,West,Electronics,Laptop,8,55000,0.05,418000.0,Consumer
+10424,2025-06-15,East,Clothing,Jacket,8,3200,0.05,24320.0,Corporate
+10425,2025-12-16,North,Furniture,Bookshelf,8,6000,0.05,45600.0,Consumer
+10426,2025-03-22,West,Electronics,Smartwatch,1,9000,0.0,9000.0,Corporate
+10427,2025-11-29,East,Electronics,Smartwatch,4,9000,0.0,36000.0,Consumer
+10428,2025-02-12,East,Stationery,Notebook,6,150,0.05,855.0,Small Business
+10429,2025-12-25,South,Furniture,Office Chair,7,7500,0.05,49875.0,Corporate
+10430,2025-09-02,North,Electronics,Laptop,1,55000,0.0,55000.0,Consumer
+10431,2025-01-05,East,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+10432,2025-02-06,South,Clothing,Jeans,3,2200,0.1,5940.0,Corporate
+10433,2025-07-08,East,Electronics,Laptop,2,55000,0.05,104500.0,Consumer
+10434,2025-09-29,North,Clothing,Jacket,3,3200,0.0,9600.0,Small Business
+10435,2025-11-18,South,Furniture,Desk,6,12000,0.0,72000.0,Corporate
+10436,2025-03-13,North,Clothing,Jacket,2,3200,0.0,6400.0,Small Business
+10437,2025-03-13,South,Clothing,T-Shirt,7,800,0.05,5320.0,Corporate
+10438,2025-12-04,East,Electronics,Headphones,5,3500,0.0,17500.0,Consumer
+10439,2025-11-27,North,Furniture,Bookshelf,7,6000,0.05,39900.0,Consumer
+10440,2025-09-13,North,Clothing,T-Shirt,2,800,0.0,1600.0,Small Business
+10441,2025-07-18,West,Electronics,Smartphone,6,28000,0.0,168000.0,Corporate
+10442,2025-10-28,North,Furniture,Desk,2,12000,0.0,24000.0,Consumer
+10443,2025-07-23,East,Stationery,Notebook,1,150,0.0,150.0,Small Business
+10444,2025-11-24,South,Clothing,T-Shirt,7,800,0.0,5600.0,Corporate
+10445,2025-04-15,South,Electronics,Smartphone,2,28000,0.15,47600.0,Small Business
+10446,2025-12-24,West,Stationery,Pen Set,2,400,0.05,760.0,Small Business
+10447,2025-08-11,North,Furniture,Office Chair,4,7500,0.0,30000.0,Corporate
+10448,2025-01-07,South,Electronics,Smartphone,3,28000,0.0,84000.0,Small Business
+10449,2025-09-25,East,Electronics,Headphones,8,3500,0.05,26600.0,Consumer
+10450,2025-01-16,East,Stationery,Notebook,5,150,0.0,750.0,Corporate
+10451,2025-12-31,North,Stationery,Planner,2,650,0.05,1235.0,Corporate
+10452,2025-09-13,South,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10453,2025-12-12,North,Furniture,Desk,2,12000,0.15,20400.0,Consumer
+10454,2025-01-24,West,Electronics,Laptop,1,55000,0.0,55000.0,Corporate
+10455,2025-10-11,West,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+10456,2025-05-19,North,Stationery,Notebook,7,150,0.05,997.5,Small Business
+10457,2025-04-25,North,Stationery,Notebook,1,150,0.0,150.0,Corporate
+10458,2025-06-17,North,Electronics,Smartwatch,5,9000,0.05,42750.0,Small Business
+10459,2025-05-30,East,Clothing,Jacket,6,3200,0.0,19200.0,Small Business
+10460,2025-09-10,South,Furniture,Desk,6,12000,0.15,61200.0,Small Business
+10461,2025-01-13,South,Furniture,Office Chair,1,7500,0.1,6750.0,Small Business
+10462,2025-01-01,West,Stationery,Planner,1,650,0.05,617.5,Small Business
+10463,2025-05-02,West,Stationery,Notebook,4,150,0.15,510.0,Corporate
+10464,2025-01-23,South,Electronics,Headphones,5,3500,0.0,17500.0,Small Business
+10465,2025-02-13,North,Clothing,Jeans,6,2200,0.1,11880.0,Small Business
+10466,2025-10-31,North,Furniture,Bookshelf,7,6000,0.0,42000.0,Corporate
+10467,2025-06-11,West,Furniture,Office Chair,5,7500,0.05,35625.0,Small Business
+10468,2025-04-30,North,Stationery,Pen Set,8,400,0.05,3040.0,Consumer
+10469,2025-02-24,South,Furniture,Bookshelf,2,6000,0.0,12000.0,Corporate
+10470,2025-10-02,East,Clothing,T-Shirt,7,800,0.0,5600.0,Consumer
+10471,2025-03-03,North,Clothing,T-Shirt,8,800,0.05,6080.0,Consumer
+10472,2025-06-17,South,Stationery,Planner,1,650,0.0,650.0,Consumer
+10473,2025-01-26,East,Furniture,Desk,7,12000,0.15,71400.0,Corporate
+10474,2025-10-12,South,Furniture,Office Chair,7,7500,0.1,47250.0,Consumer
+10475,2025-01-07,North,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+10476,2025-12-18,North,Furniture,Office Chair,7,7500,0.05,49875.0,Small Business
+10477,2025-04-12,West,Stationery,Notebook,1,150,0.0,150.0,Consumer
+10478,2025-08-25,North,Electronics,Smartphone,2,28000,0.0,56000.0,Consumer
+10479,2025-01-16,West,Clothing,Jeans,7,2200,0.1,13860.0,Small Business
+10480,2025-04-06,East,Clothing,Jacket,6,3200,0.0,19200.0,Corporate
+10481,2025-11-14,South,Clothing,Jacket,1,3200,0.15,2720.0,Small Business
+10482,2025-09-03,North,Stationery,Pen Set,7,400,0.15,2380.0,Consumer
+10483,2025-04-13,South,Stationery,Pen Set,3,400,0.1,1080.0,Small Business
+10484,2025-10-06,West,Electronics,Smartwatch,6,9000,0.1,48600.0,Corporate
+10485,2025-01-14,East,Stationery,Pen Set,5,400,0.0,2000.0,Small Business
+10486,2025-08-30,East,Furniture,Office Chair,5,7500,0.0,37500.0,Small Business
+10487,2025-12-03,South,Furniture,Office Chair,2,7500,0.0,15000.0,Corporate
+10488,2025-03-30,South,Electronics,Headphones,7,3500,0.05,23275.0,Consumer
+10489,2025-01-15,East,Stationery,Planner,6,650,0.15,3315.0,Small Business
+10490,2025-10-05,East,Furniture,Bookshelf,4,6000,0.1,21600.0,Consumer
+10491,2025-04-30,South,Clothing,Jacket,2,3200,0.0,6400.0,Consumer
+10492,2025-04-14,South,Clothing,Jacket,6,3200,0.15,16320.0,Corporate
+10493,2025-03-17,South,Furniture,Desk,1,12000,0.0,12000.0,Consumer
+10494,2025-10-28,North,Stationery,Notebook,6,150,0.1,810.0,Corporate
+10495,2025-08-12,West,Stationery,Pen Set,3,400,0.0,1200.0,Small Business
+10496,2025-12-07,South,Stationery,Notebook,6,150,0.0,900.0,Corporate
+10497,2025-04-01,North,Stationery,Planner,5,650,0.0,3250.0,Small Business
+10498,2025-11-05,East,Clothing,Jeans,1,2200,0.0,2200.0,Small Business
+10499,2025-03-14,East,Furniture,Bookshelf,2,6000,0.1,10800.0,Small Business
+10500,2025-03-27,North,Electronics,Headphones,6,3500,0.05,19950.0,Small Business
+10501,2025-04-18,South,Stationery,Pen Set,1,400,0.05,380.0,Small Business
+10502,2025-01-01,North,Electronics,Smartphone,5,28000,0.0,140000.0,Corporate
+10503,2025-07-31,West,Clothing,Jeans,7,2200,0.0,15400.0,Corporate
+10504,2025-09-03,South,Stationery,Planner,7,650,0.0,4550.0,Consumer
+10505,2025-01-11,East,Clothing,Jacket,1,3200,0.05,3040.0,Corporate
+10506,2025-07-12,South,Electronics,Laptop,6,55000,0.0,330000.0,Small Business
+10507,2025-11-11,West,Electronics,Laptop,6,55000,0.15,280500.0,Small Business
+10508,2025-08-11,South,Electronics,Smartwatch,3,9000,0.15,22950.0,Consumer
+10509,2025-07-29,East,Electronics,Smartphone,4,28000,0.0,112000.0,Small Business
+10510,2025-01-26,West,Stationery,Pen Set,4,400,0.0,1600.0,Small Business
+10511,2025-01-02,West,Clothing,Jacket,1,3200,0.05,3040.0,Consumer
+10512,2025-02-19,North,Stationery,Planner,8,650,0.0,5200.0,Consumer
+10513,2025-08-31,North,Furniture,Bookshelf,5,6000,0.0,30000.0,Corporate
+10514,2025-02-16,West,Clothing,T-Shirt,8,800,0.05,6080.0,Consumer
+10515,2025-08-17,North,Stationery,Pen Set,6,400,0.0,2400.0,Corporate
+10516,2025-05-18,North,Clothing,T-Shirt,5,800,0.0,4000.0,Consumer
+10517,2025-07-31,South,Electronics,Laptop,6,55000,0.15,280500.0,Small Business
+10518,2025-12-18,West,Electronics,Smartwatch,7,9000,0.15,53550.0,Small Business
+10519,2025-07-22,North,Furniture,Desk,5,12000,0.0,60000.0,Small Business
+10520,2025-03-27,South,Furniture,Office Chair,8,7500,0.0,60000.0,Consumer
+10521,2025-12-16,West,Furniture,Office Chair,7,7500,0.0,52500.0,Consumer
+10522,2025-02-04,North,Furniture,Bookshelf,5,6000,0.05,28500.0,Corporate
+10523,2025-09-24,West,Clothing,Jeans,6,2200,0.05,12540.0,Consumer
+10524,2025-03-17,North,Clothing,Jacket,7,3200,0.0,22400.0,Consumer
+10525,2025-05-16,West,Electronics,Smartphone,6,28000,0.1,151200.0,Small Business
+10526,2025-03-30,East,Clothing,Jeans,8,2200,0.0,17600.0,Corporate
+10527,2025-07-22,East,Furniture,Bookshelf,7,6000,0.0,42000.0,Small Business
+10528,2025-07-10,North,Furniture,Office Chair,8,7500,0.05,57000.0,Corporate
+10529,2025-12-23,North,Stationery,Pen Set,5,400,0.1,1800.0,Consumer
+10530,2025-05-18,West,Furniture,Desk,8,12000,0.05,91200.0,Small Business
+10531,2025-07-28,West,Electronics,Headphones,8,3500,0.0,28000.0,Small Business
+10532,2025-06-09,West,Stationery,Notebook,3,150,0.0,450.0,Consumer
+10533,2025-01-30,South,Electronics,Headphones,4,3500,0.0,14000.0,Consumer
+10534,2025-05-21,East,Clothing,Jacket,6,3200,0.0,19200.0,Corporate
+10535,2025-05-04,East,Clothing,Jeans,2,2200,0.0,4400.0,Corporate
+10536,2025-10-10,East,Clothing,Jacket,8,3200,0.15,21760.0,Corporate
+10537,2025-01-15,West,Furniture,Desk,2,12000,0.05,22800.0,Consumer
+10538,2025-11-28,South,Furniture,Bookshelf,4,6000,0.0,24000.0,Small Business
+10539,2025-01-11,North,Furniture,Desk,7,12000,0.15,71400.0,Corporate
+10540,2025-01-05,South,Furniture,Bookshelf,3,6000,0.15,15300.0,Corporate
+10541,2025-07-12,East,Stationery,Planner,5,650,0.1,2925.0,Corporate
+10542,2025-12-13,West,Stationery,Notebook,8,150,0.05,1140.0,Small Business
+10543,2025-11-28,East,Electronics,Laptop,6,55000,0.15,280500.0,Corporate
+10544,2025-05-22,East,Electronics,Smartwatch,2,9000,0.05,17100.0,Corporate
+10545,2025-03-18,South,Stationery,Planner,5,650,0.0,3250.0,Consumer
+10546,2025-01-14,West,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10547,2025-01-19,South,Stationery,Pen Set,7,400,0.1,2520.0,Corporate
+10548,2025-09-17,East,Furniture,Bookshelf,8,6000,0.05,45600.0,Consumer
+10549,2025-03-07,East,Furniture,Desk,2,12000,0.1,21600.0,Small Business
+10550,2025-04-24,East,Furniture,Bookshelf,6,6000,0.0,36000.0,Consumer
+10551,2025-05-14,East,Stationery,Pen Set,6,400,0.05,2280.0,Corporate
+10552,2025-10-25,North,Electronics,Smartwatch,1,9000,0.15,7650.0,Corporate
+10553,2025-09-29,East,Furniture,Bookshelf,2,6000,0.1,10800.0,Corporate
+10554,2025-06-25,West,Electronics,Headphones,3,3500,0.0,10500.0,Small Business
+10555,2025-02-11,West,Clothing,Jacket,6,3200,0.0,19200.0,Corporate
+10556,2025-08-20,East,Furniture,Desk,1,12000,0.0,12000.0,Consumer
+10557,2025-02-15,South,Furniture,Bookshelf,3,6000,0.1,16200.0,Small Business
+10558,2025-08-08,West,Clothing,Jeans,7,2200,0.1,13860.0,Corporate
+10559,2025-01-08,East,Electronics,Laptop,4,55000,0.05,209000.0,Small Business
+10560,2025-04-26,East,Furniture,Office Chair,1,7500,0.0,7500.0,Corporate
+10561,2025-10-29,East,Furniture,Office Chair,7,7500,0.15,44625.0,Consumer
+10562,2025-08-22,East,Electronics,Laptop,5,55000,0.05,261250.0,Corporate
+10563,2025-04-07,South,Furniture,Desk,8,12000,0.05,91200.0,Corporate
+10564,2025-04-19,North,Electronics,Headphones,4,3500,0.0,14000.0,Small Business
+10565,2025-07-12,East,Furniture,Office Chair,6,7500,0.0,45000.0,Small Business
+10566,2025-01-25,North,Electronics,Laptop,2,55000,0.0,110000.0,Corporate
+10567,2025-05-10,West,Clothing,T-Shirt,2,800,0.15,1360.0,Small Business
+10568,2025-08-04,North,Furniture,Office Chair,1,7500,0.05,7125.0,Small Business
+10569,2025-02-23,North,Stationery,Planner,3,650,0.1,1755.0,Corporate
+10570,2025-11-08,South,Electronics,Laptop,8,55000,0.0,440000.0,Corporate
+10571,2025-03-24,North,Furniture,Desk,7,12000,0.05,79800.0,Small Business
+10572,2025-05-01,North,Clothing,Jacket,8,3200,0.05,24320.0,Consumer
+10573,2025-02-16,North,Electronics,Laptop,8,55000,0.0,440000.0,Small Business
+10574,2025-06-01,East,Electronics,Smartphone,4,28000,0.1,100800.0,Corporate
+10575,2025-05-29,East,Electronics,Laptop,3,55000,0.0,165000.0,Small Business
+10576,2025-01-24,North,Stationery,Pen Set,2,400,0.0,800.0,Consumer
+10577,2025-11-15,East,Furniture,Desk,6,12000,0.1,64800.0,Small Business
+10578,2025-02-28,West,Electronics,Smartphone,6,28000,0.0,168000.0,Corporate
+10579,2025-08-04,South,Clothing,T-Shirt,7,800,0.1,5040.0,Consumer
+10580,2025-02-23,West,Furniture,Bookshelf,1,6000,0.0,6000.0,Small Business
+10581,2025-11-09,West,Clothing,Jeans,8,2200,0.0,17600.0,Corporate
+10582,2025-02-27,West,Electronics,Headphones,8,3500,0.1,25200.0,Corporate
+10583,2025-01-07,South,Electronics,Laptop,5,55000,0.05,261250.0,Small Business
+10584,2025-12-05,South,Stationery,Planner,2,650,0.1,1170.0,Corporate
+10585,2025-10-13,North,Stationery,Planner,7,650,0.0,4550.0,Consumer
+10586,2025-03-26,North,Furniture,Bookshelf,8,6000,0.1,43200.0,Corporate
+10587,2025-01-26,South,Stationery,Notebook,6,150,0.05,855.0,Small Business
+10588,2025-08-24,West,Clothing,T-Shirt,4,800,0.0,3200.0,Small Business
+10589,2025-06-11,North,Clothing,Jacket,8,3200,0.1,23040.0,Corporate
+10590,2025-01-19,North,Electronics,Laptop,7,55000,0.1,346500.0,Consumer
+10591,2025-06-24,East,Stationery,Planner,4,650,0.1,2340.0,Consumer
+10592,2025-11-14,West,Furniture,Desk,6,12000,0.15,61200.0,Small Business
+10593,2025-02-19,South,Stationery,Planner,8,650,0.0,5200.0,Consumer
+10594,2025-09-25,East,Stationery,Pen Set,5,400,0.15,1700.0,Small Business
+10595,2025-03-13,West,Electronics,Laptop,3,55000,0.1,148500.0,Consumer
+10596,2025-03-03,West,Stationery,Planner,4,650,0.0,2600.0,Consumer
+10597,2025-08-01,North,Clothing,Jacket,6,3200,0.0,19200.0,Small Business
+10598,2025-09-16,South,Electronics,Smartwatch,8,9000,0.15,61200.0,Corporate
+10599,2025-09-05,South,Electronics,Laptop,7,55000,0.15,327250.0,Small Business
+10600,2025-07-18,East,Furniture,Bookshelf,3,6000,0.0,18000.0,Small Business
+10601,2025-07-23,East,Clothing,T-Shirt,4,800,0.05,3040.0,Corporate
+10602,2025-11-05,East,Clothing,Jacket,3,3200,0.1,8640.0,Small Business
+10603,2025-04-18,East,Stationery,Planner,4,650,0.0,2600.0,Small Business
+10604,2025-09-15,East,Stationery,Planner,3,650,0.0,1950.0,Small Business
+10605,2025-10-20,West,Electronics,Smartphone,8,28000,0.15,190400.0,Small Business
+10606,2025-02-24,North,Stationery,Pen Set,1,400,0.15,340.0,Corporate
+10607,2025-05-17,South,Furniture,Office Chair,1,7500,0.0,7500.0,Corporate
+10608,2025-04-15,North,Stationery,Notebook,1,150,0.05,142.5,Corporate
+10609,2025-07-19,South,Clothing,Jacket,4,3200,0.15,10880.0,Small Business
+10610,2025-07-18,West,Stationery,Planner,1,650,0.1,585.0,Small Business
+10611,2025-05-09,South,Stationery,Planner,1,650,0.0,650.0,Small Business
+10612,2025-10-07,South,Clothing,Jacket,6,3200,0.15,16320.0,Small Business
+10613,2025-12-16,North,Furniture,Desk,8,12000,0.0,96000.0,Consumer
+10614,2025-01-21,West,Furniture,Bookshelf,2,6000,0.1,10800.0,Corporate
+10615,2025-05-11,North,Stationery,Notebook,3,150,0.15,382.5,Corporate
+10616,2025-03-20,East,Clothing,Jeans,3,2200,0.0,6600.0,Small Business
+10617,2025-10-09,East,Electronics,Smartphone,8,28000,0.15,190400.0,Consumer
+10618,2025-09-24,North,Stationery,Planner,4,650,0.0,2600.0,Small Business
+10619,2025-06-28,South,Furniture,Desk,7,12000,0.0,84000.0,Consumer
+10620,2025-04-22,West,Stationery,Pen Set,6,400,0.05,2280.0,Small Business
+10621,2025-05-04,South,Electronics,Laptop,6,55000,0.1,297000.0,Consumer
+10622,2025-05-12,East,Stationery,Pen Set,2,400,0.1,720.0,Consumer
+10623,2025-01-23,East,Stationery,Planner,8,650,0.1,4680.0,Small Business
+10624,2025-03-27,North,Furniture,Desk,2,12000,0.0,24000.0,Small Business
+10625,2025-02-23,South,Electronics,Headphones,4,3500,0.1,12600.0,Small Business
+10626,2025-01-13,West,Clothing,Jeans,2,2200,0.0,4400.0,Small Business
+10627,2025-01-28,South,Stationery,Notebook,2,150,0.0,300.0,Corporate
+10628,2025-07-18,West,Electronics,Headphones,5,3500,0.1,15750.0,Small Business
+10629,2025-07-19,North,Clothing,T-Shirt,6,800,0.0,4800.0,Small Business
+10630,2025-07-03,North,Electronics,Laptop,1,55000,0.0,55000.0,Corporate
+10631,2025-08-13,West,Stationery,Planner,2,650,0.05,1235.0,Corporate
+10632,2025-04-23,South,Electronics,Smartwatch,3,9000,0.15,22950.0,Small Business
+10633,2025-06-02,East,Clothing,Jeans,5,2200,0.0,11000.0,Consumer
+10634,2025-10-21,West,Furniture,Office Chair,1,7500,0.0,7500.0,Small Business
+10635,2025-04-19,West,Electronics,Smartphone,4,28000,0.05,106400.0,Small Business
+10636,2025-11-12,East,Furniture,Office Chair,3,7500,0.0,22500.0,Consumer
+10637,2025-08-25,North,Electronics,Headphones,1,3500,0.15,2975.0,Corporate
+10638,2025-10-25,West,Electronics,Smartphone,2,28000,0.0,56000.0,Corporate
+10639,2025-05-26,North,Stationery,Notebook,4,150,0.0,600.0,Consumer
+10640,2025-11-12,East,Stationery,Pen Set,8,400,0.05,3040.0,Small Business
+10641,2025-08-08,South,Furniture,Bookshelf,6,6000,0.05,34200.0,Consumer
+10642,2025-05-22,East,Stationery,Notebook,4,150,0.1,540.0,Consumer
+10643,2025-07-03,East,Stationery,Pen Set,8,400,0.1,2880.0,Corporate
+10644,2025-03-13,South,Electronics,Headphones,2,3500,0.05,6650.0,Corporate
+10645,2025-11-20,North,Electronics,Laptop,1,55000,0.15,46750.0,Small Business
+10646,2025-10-10,East,Clothing,Jeans,4,2200,0.0,8800.0,Small Business
+10647,2025-07-20,South,Clothing,Jeans,3,2200,0.05,6270.0,Small Business
+10648,2025-09-19,North,Stationery,Notebook,8,150,0.15,1020.0,Corporate
+10649,2025-11-11,South,Stationery,Planner,1,650,0.0,650.0,Small Business
+10650,2025-10-17,South,Furniture,Desk,3,12000,0.0,36000.0,Small Business
+10651,2025-09-07,South,Clothing,T-Shirt,1,800,0.0,800.0,Consumer
+10652,2025-12-09,South,Stationery,Pen Set,4,400,0.0,1600.0,Small Business
+10653,2025-01-24,North,Stationery,Pen Set,8,400,0.1,2880.0,Small Business
+10654,2025-10-24,South,Stationery,Notebook,5,150,0.05,712.5,Corporate
+10655,2025-05-09,West,Clothing,T-Shirt,2,800,0.15,1360.0,Consumer
+10656,2025-09-04,North,Clothing,T-Shirt,6,800,0.1,4320.0,Small Business
+10657,2025-02-09,East,Furniture,Desk,3,12000,0.0,36000.0,Consumer
+10658,2025-11-05,North,Furniture,Office Chair,3,7500,0.05,21375.0,Small Business
+10659,2025-09-04,West,Furniture,Desk,6,12000,0.0,72000.0,Corporate
+10660,2025-01-12,South,Furniture,Bookshelf,3,6000,0.1,16200.0,Consumer
+10661,2025-11-19,North,Furniture,Bookshelf,3,6000,0.0,18000.0,Small Business
+10662,2025-04-03,West,Furniture,Office Chair,3,7500,0.05,21375.0,Small Business
+10663,2025-08-18,West,Electronics,Smartphone,2,28000,0.0,56000.0,Corporate
+10664,2025-03-15,South,Furniture,Office Chair,7,7500,0.15,44625.0,Small Business
+10665,2025-11-02,North,Stationery,Notebook,6,150,0.1,810.0,Consumer
+10666,2025-01-09,South,Clothing,T-Shirt,3,800,0.0,2400.0,Small Business
+10667,2025-09-01,North,Clothing,Jacket,2,3200,0.0,6400.0,Small Business
+10668,2025-11-05,North,Electronics,Laptop,8,55000,0.0,440000.0,Small Business
+10669,2025-01-23,West,Clothing,Jeans,7,2200,0.05,14630.0,Consumer
+10670,2025-12-23,North,Clothing,T-Shirt,6,800,0.15,4080.0,Corporate
+10671,2025-02-12,East,Furniture,Desk,8,12000,0.0,96000.0,Small Business
+10672,2025-12-30,North,Clothing,T-Shirt,4,800,0.0,3200.0,Small Business
+10673,2025-12-19,East,Electronics,Laptop,7,55000,0.0,385000.0,Corporate
+10674,2025-11-30,East,Stationery,Notebook,3,150,0.1,405.0,Corporate
+10675,2025-05-22,West,Clothing,Jeans,6,2200,0.15,11220.0,Consumer
+10676,2025-07-09,West,Clothing,Jeans,8,2200,0.0,17600.0,Corporate
+10677,2025-03-12,North,Stationery,Planner,6,650,0.1,3510.0,Small Business
+10678,2025-04-20,West,Furniture,Desk,3,12000,0.0,36000.0,Corporate
+10679,2025-02-16,South,Electronics,Headphones,7,3500,0.0,24500.0,Corporate
+10680,2025-04-24,East,Clothing,Jacket,2,3200,0.05,6080.0,Consumer
+10681,2025-12-02,East,Electronics,Smartwatch,7,9000,0.15,53550.0,Small Business
+10682,2025-01-06,South,Electronics,Headphones,8,3500,0.1,25200.0,Small Business
+10683,2025-09-19,South,Stationery,Notebook,1,150,0.15,127.5,Small Business
+10684,2025-05-03,North,Furniture,Bookshelf,1,6000,0.05,5700.0,Consumer
+10685,2025-12-09,West,Electronics,Smartphone,7,28000,0.05,186200.0,Corporate
+10686,2025-02-16,East,Furniture,Bookshelf,1,6000,0.0,6000.0,Small Business
+10687,2025-11-07,South,Stationery,Pen Set,5,400,0.0,2000.0,Corporate
+10688,2025-03-31,West,Clothing,Jeans,1,2200,0.05,2090.0,Small Business
+10689,2025-03-01,East,Electronics,Laptop,5,55000,0.05,261250.0,Small Business
+10690,2025-10-16,West,Stationery,Planner,8,650,0.1,4680.0,Consumer
+10691,2025-01-15,West,Stationery,Pen Set,8,400,0.15,2720.0,Consumer
+10692,2025-12-13,South,Stationery,Notebook,7,150,0.0,1050.0,Corporate
+10693,2025-05-08,East,Clothing,T-Shirt,1,800,0.05,760.0,Consumer
+10694,2025-10-11,South,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10695,2025-05-18,South,Stationery,Pen Set,4,400,0.15,1360.0,Small Business
+10696,2025-05-04,East,Furniture,Desk,4,12000,0.0,48000.0,Consumer
+10697,2025-07-02,South,Furniture,Office Chair,4,7500,0.15,25500.0,Consumer
+10698,2025-01-04,North,Electronics,Laptop,8,55000,0.15,374000.0,Corporate
+10699,2025-10-22,East,Stationery,Planner,6,650,0.1,3510.0,Corporate
+10700,2025-04-24,South,Furniture,Bookshelf,5,6000,0.1,27000.0,Consumer
+10701,2025-06-27,West,Clothing,T-Shirt,1,800,0.15,680.0,Small Business
+10702,2025-08-24,East,Furniture,Desk,2,12000,0.15,20400.0,Small Business
+10703,2025-10-25,North,Electronics,Laptop,4,55000,0.1,198000.0,Corporate
+10704,2025-10-08,East,Stationery,Planner,5,650,0.0,3250.0,Consumer
+10705,2025-04-05,West,Stationery,Pen Set,6,400,0.05,2280.0,Corporate
+10706,2025-07-25,East,Furniture,Desk,6,12000,0.05,68400.0,Corporate
+10707,2025-12-18,South,Furniture,Bookshelf,3,6000,0.15,15300.0,Consumer
+10708,2025-04-11,South,Stationery,Notebook,7,150,0.1,945.0,Small Business
+10709,2025-08-04,West,Furniture,Desk,1,12000,0.0,12000.0,Consumer
+10710,2025-10-15,North,Stationery,Pen Set,5,400,0.05,1900.0,Corporate
+10711,2025-05-11,West,Electronics,Headphones,1,3500,0.0,3500.0,Small Business
+10712,2025-07-04,East,Electronics,Smartwatch,6,9000,0.05,51300.0,Small Business
+10713,2025-03-04,East,Stationery,Pen Set,1,400,0.1,360.0,Small Business
+10714,2025-07-01,East,Furniture,Bookshelf,3,6000,0.05,17100.0,Small Business
+10715,2025-07-15,East,Clothing,Jeans,8,2200,0.0,17600.0,Corporate
+10716,2025-11-20,West,Furniture,Office Chair,6,7500,0.1,40500.0,Consumer
+10717,2025-06-10,East,Electronics,Headphones,6,3500,0.0,21000.0,Small Business
+10718,2025-11-27,West,Stationery,Planner,5,650,0.15,2762.5,Corporate
+10719,2025-03-27,South,Clothing,T-Shirt,8,800,0.1,5760.0,Consumer
+10720,2025-12-25,North,Furniture,Bookshelf,4,6000,0.05,22800.0,Consumer
+10721,2025-02-02,West,Furniture,Desk,2,12000,0.0,24000.0,Small Business
+10722,2025-02-12,North,Electronics,Laptop,7,55000,0.15,327250.0,Corporate
+10723,2025-04-28,South,Furniture,Office Chair,7,7500,0.05,49875.0,Small Business
+10724,2025-09-27,South,Stationery,Pen Set,3,400,0.0,1200.0,Consumer
+10725,2025-08-28,East,Electronics,Smartphone,6,28000,0.1,151200.0,Small Business
+10726,2025-11-02,West,Clothing,Jacket,3,3200,0.15,8160.0,Small Business
+10727,2025-09-04,South,Clothing,Jeans,5,2200,0.05,10450.0,Consumer
+10728,2025-05-14,South,Clothing,T-Shirt,6,800,0.1,4320.0,Corporate
+10729,2025-05-27,West,Electronics,Laptop,3,55000,0.05,156750.0,Small Business
+10730,2025-01-05,West,Electronics,Smartwatch,8,9000,0.05,68400.0,Corporate
+10731,2025-07-30,West,Furniture,Office Chair,6,7500,0.0,45000.0,Corporate
+10732,2025-04-23,East,Furniture,Office Chair,7,7500,0.1,47250.0,Consumer
+10733,2025-11-10,East,Clothing,Jeans,4,2200,0.15,7480.0,Corporate
+10734,2025-04-04,South,Stationery,Pen Set,4,400,0.0,1600.0,Corporate
+10735,2025-12-25,West,Electronics,Smartwatch,8,9000,0.05,68400.0,Consumer
+10736,2025-10-01,North,Stationery,Notebook,3,150,0.0,450.0,Consumer
+10737,2025-08-13,North,Electronics,Smartphone,5,28000,0.0,140000.0,Consumer
+10738,2025-04-22,East,Electronics,Headphones,1,3500,0.1,3150.0,Corporate
+10739,2025-12-23,North,Stationery,Pen Set,6,400,0.1,2160.0,Corporate
+10740,2025-07-20,North,Electronics,Headphones,1,3500,0.05,3325.0,Small Business
+10741,2025-07-15,North,Clothing,Jacket,4,3200,0.05,12160.0,Consumer
+10742,2025-01-18,South,Furniture,Desk,8,12000,0.0,96000.0,Corporate
+10743,2025-12-15,East,Electronics,Headphones,8,3500,0.1,25200.0,Corporate
+10744,2025-09-24,North,Furniture,Bookshelf,1,6000,0.15,5100.0,Corporate
+10745,2025-07-04,North,Clothing,Jeans,5,2200,0.0,11000.0,Small Business
+10746,2025-06-16,North,Furniture,Office Chair,4,7500,0.1,27000.0,Consumer
+10747,2025-05-05,North,Stationery,Planner,2,650,0.1,1170.0,Consumer
+10748,2025-02-15,South,Clothing,Jeans,3,2200,0.05,6270.0,Consumer
+10749,2025-01-31,East,Clothing,Jacket,6,3200,0.0,19200.0,Small Business
+10750,2025-09-07,South,Furniture,Bookshelf,2,6000,0.0,12000.0,Corporate
+10751,2025-12-19,West,Stationery,Pen Set,4,400,0.0,1600.0,Corporate
+10752,2025-12-28,West,Furniture,Desk,1,12000,0.1,10800.0,Small Business
+10753,2025-10-18,South,Stationery,Planner,8,650,0.0,5200.0,Small Business
+10754,2025-11-03,South,Stationery,Pen Set,8,400,0.05,3040.0,Consumer
+10755,2025-10-05,East,Furniture,Desk,5,12000,0.05,57000.0,Corporate
+10756,2025-11-14,East,Electronics,Smartwatch,3,9000,0.0,27000.0,Small Business
+10757,2025-07-18,South,Furniture,Desk,2,12000,0.15,20400.0,Small Business
+10758,2025-05-25,East,Clothing,Jeans,3,2200,0.15,5610.0,Corporate
+10759,2025-12-04,North,Stationery,Notebook,2,150,0.15,255.0,Consumer
+10760,2025-02-24,West,Furniture,Office Chair,1,7500,0.0,7500.0,Consumer
+10761,2025-09-27,East,Electronics,Laptop,7,55000,0.1,346500.0,Consumer
+10762,2025-04-17,West,Stationery,Notebook,2,150,0.0,300.0,Consumer
+10763,2025-10-13,West,Clothing,Jeans,1,2200,0.05,2090.0,Corporate
+10764,2025-06-05,North,Electronics,Smartphone,1,28000,0.0,28000.0,Consumer
+10765,2025-07-17,South,Electronics,Laptop,4,55000,0.15,187000.0,Consumer
+10766,2025-10-13,West,Furniture,Bookshelf,3,6000,0.15,15300.0,Small Business
+10767,2025-02-23,South,Electronics,Smartphone,8,28000,0.1,201600.0,Consumer
+10768,2025-10-01,West,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10769,2025-07-31,West,Stationery,Planner,6,650,0.05,3705.0,Small Business
+10770,2025-10-07,South,Stationery,Planner,4,650,0.15,2210.0,Corporate
+10771,2025-07-23,North,Stationery,Pen Set,8,400,0.1,2880.0,Small Business
+10772,2025-03-11,East,Electronics,Smartphone,1,28000,0.15,23800.0,Consumer
+10773,2025-01-12,East,Stationery,Notebook,4,150,0.05,570.0,Small Business
+10774,2025-07-02,South,Furniture,Office Chair,1,7500,0.1,6750.0,Consumer
+10775,2025-05-12,East,Stationery,Pen Set,4,400,0.0,1600.0,Consumer
+10776,2025-06-16,West,Clothing,Jeans,4,2200,0.0,8800.0,Consumer
+10777,2025-11-25,East,Clothing,Jeans,2,2200,0.15,3740.0,Consumer
+10778,2025-06-28,West,Clothing,Jacket,1,3200,0.05,3040.0,Corporate
+10779,2025-01-28,East,Electronics,Headphones,1,3500,0.1,3150.0,Small Business
+10780,2025-09-15,South,Electronics,Smartphone,3,28000,0.05,79800.0,Consumer
+10781,2025-10-22,North,Electronics,Smartwatch,8,9000,0.15,61200.0,Consumer
+10782,2025-03-09,East,Clothing,T-Shirt,7,800,0.0,5600.0,Consumer
+10783,2025-07-24,East,Clothing,Jeans,1,2200,0.15,1870.0,Consumer
+10784,2025-03-11,West,Clothing,Jeans,7,2200,0.0,15400.0,Small Business
+10785,2025-04-11,South,Furniture,Desk,7,12000,0.15,71400.0,Consumer
+10786,2025-12-17,North,Electronics,Smartphone,7,28000,0.05,186200.0,Consumer
+10787,2025-04-08,East,Clothing,T-Shirt,6,800,0.05,4560.0,Corporate
+10788,2025-11-12,West,Electronics,Smartphone,3,28000,0.05,79800.0,Small Business
+10789,2025-04-13,East,Furniture,Desk,1,12000,0.0,12000.0,Consumer
+10790,2025-11-14,South,Electronics,Laptop,1,55000,0.0,55000.0,Corporate
+10791,2025-08-19,West,Electronics,Smartphone,2,28000,0.05,53200.0,Consumer
+10792,2025-10-07,East,Stationery,Notebook,4,150,0.0,600.0,Small Business
+10793,2025-07-12,North,Clothing,Jeans,3,2200,0.0,6600.0,Corporate
+10794,2025-12-23,East,Furniture,Office Chair,5,7500,0.0,37500.0,Consumer
+10795,2025-07-18,East,Clothing,Jeans,1,2200,0.0,2200.0,Small Business
+10796,2025-11-29,West,Stationery,Notebook,1,150,0.05,142.5,Consumer
+10797,2025-09-06,North,Clothing,Jeans,2,2200,0.05,4180.0,Consumer
+10798,2025-12-31,North,Furniture,Bookshelf,8,6000,0.15,40800.0,Consumer
+10799,2025-09-08,West,Furniture,Bookshelf,5,6000,0.05,28500.0,Small Business
+10800,2025-07-01,East,Furniture,Office Chair,6,7500,0.05,42750.0,Consumer
+10801,2025-01-16,East,Stationery,Notebook,5,150,0.1,675.0,Consumer
+10802,2025-02-14,West,Furniture,Desk,7,12000,0.0,84000.0,Small Business
+10803,2025-03-20,West,Furniture,Desk,4,12000,0.15,40800.0,Corporate
+10804,2025-12-01,South,Stationery,Pen Set,3,400,0.0,1200.0,Small Business
+10805,2025-03-11,West,Furniture,Office Chair,5,7500,0.15,31875.0,Consumer
+10806,2025-09-30,North,Furniture,Desk,2,12000,0.15,20400.0,Consumer
+10807,2025-07-31,West,Stationery,Notebook,1,150,0.05,142.5,Corporate
+10808,2025-04-07,North,Clothing,Jeans,5,2200,0.0,11000.0,Consumer
+10809,2025-10-18,South,Furniture,Office Chair,5,7500,0.15,31875.0,Small Business
+10810,2025-02-10,West,Furniture,Office Chair,1,7500,0.05,7125.0,Consumer
+10811,2025-07-18,West,Clothing,Jeans,6,2200,0.0,13200.0,Corporate
+10812,2025-01-17,West,Furniture,Office Chair,4,7500,0.0,30000.0,Consumer
+10813,2025-04-15,North,Stationery,Pen Set,4,400,0.0,1600.0,Consumer
+10814,2025-08-23,South,Clothing,Jeans,8,2200,0.05,16720.0,Corporate
+10815,2025-07-21,North,Clothing,Jacket,7,3200,0.05,21280.0,Small Business
+10816,2025-05-06,West,Electronics,Smartwatch,8,9000,0.0,72000.0,Small Business
+10817,2025-05-30,West,Electronics,Smartwatch,1,9000,0.0,9000.0,Corporate
+10818,2025-08-05,East,Stationery,Pen Set,8,400,0.0,3200.0,Small Business
+10819,2025-02-16,North,Electronics,Headphones,8,3500,0.1,25200.0,Consumer
+10820,2025-08-19,North,Furniture,Desk,7,12000,0.05,79800.0,Consumer
+10821,2025-02-16,East,Clothing,Jeans,4,2200,0.1,7920.0,Corporate
+10822,2025-02-28,West,Furniture,Bookshelf,2,6000,0.0,12000.0,Small Business
+10823,2025-11-10,South,Stationery,Notebook,7,150,0.15,892.5,Corporate
+10824,2025-10-17,South,Clothing,Jacket,3,3200,0.05,9120.0,Consumer
+10825,2025-06-07,East,Furniture,Office Chair,1,7500,0.1,6750.0,Small Business
+10826,2025-03-09,South,Clothing,T-Shirt,3,800,0.0,2400.0,Consumer
+10827,2025-09-13,North,Stationery,Notebook,8,150,0.1,1080.0,Small Business
+10828,2025-12-04,West,Clothing,Jacket,4,3200,0.15,10880.0,Corporate
+10829,2025-11-04,North,Clothing,T-Shirt,2,800,0.15,1360.0,Consumer
+10830,2025-04-05,South,Stationery,Planner,4,650,0.0,2600.0,Consumer
+10831,2025-12-08,East,Stationery,Notebook,3,150,0.0,450.0,Corporate
+10832,2025-04-02,South,Electronics,Laptop,2,55000,0.1,99000.0,Small Business
+10833,2025-10-24,East,Stationery,Planner,3,650,0.1,1755.0,Consumer
+10834,2025-07-14,North,Electronics,Smartphone,6,28000,0.05,159600.0,Corporate
+10835,2025-03-04,East,Electronics,Smartphone,8,28000,0.0,224000.0,Corporate
+10836,2025-11-10,North,Clothing,Jeans,4,2200,0.0,8800.0,Consumer
+10837,2025-11-08,East,Electronics,Smartwatch,5,9000,0.1,40500.0,Corporate
+10838,2025-11-20,West,Stationery,Notebook,8,150,0.15,1020.0,Corporate
+10839,2025-04-10,North,Furniture,Bookshelf,4,6000,0.05,22800.0,Consumer
+10840,2025-11-12,West,Electronics,Smartwatch,2,9000,0.0,18000.0,Corporate
+10841,2025-11-23,South,Electronics,Smartphone,6,28000,0.15,142800.0,Consumer
+10842,2025-02-04,East,Furniture,Bookshelf,5,6000,0.05,28500.0,Corporate
+10843,2025-06-24,West,Stationery,Notebook,2,150,0.05,285.0,Small Business
+10844,2025-06-23,West,Electronics,Headphones,4,3500,0.05,13300.0,Corporate
+10845,2025-11-18,West,Electronics,Headphones,8,3500,0.0,28000.0,Small Business
+10846,2025-09-24,East,Stationery,Pen Set,7,400,0.0,2800.0,Small Business
+10847,2025-10-23,East,Stationery,Planner,1,650,0.0,650.0,Corporate
+10848,2025-06-23,West,Electronics,Headphones,5,3500,0.0,17500.0,Small Business
+10849,2025-11-01,North,Furniture,Bookshelf,7,6000,0.0,42000.0,Corporate
+10850,2025-07-31,North,Stationery,Planner,1,650,0.05,617.5,Corporate
+10851,2025-04-21,East,Furniture,Desk,8,12000,0.05,91200.0,Consumer
+10852,2025-02-17,West,Electronics,Smartphone,1,28000,0.0,28000.0,Small Business
+10853,2025-06-24,West,Electronics,Smartwatch,3,9000,0.0,27000.0,Small Business
+10854,2025-09-22,South,Stationery,Pen Set,3,400,0.0,1200.0,Consumer
+10855,2025-03-01,North,Electronics,Smartwatch,7,9000,0.15,53550.0,Corporate
+10856,2025-01-24,North,Electronics,Laptop,6,55000,0.1,297000.0,Small Business
+10857,2025-06-14,South,Stationery,Notebook,5,150,0.0,750.0,Consumer
+10858,2025-12-10,North,Stationery,Pen Set,6,400,0.1,2160.0,Corporate
+10859,2025-01-08,North,Furniture,Office Chair,5,7500,0.0,37500.0,Consumer
+10860,2025-03-14,East,Stationery,Planner,6,650,0.05,3705.0,Small Business
+10861,2025-11-10,East,Furniture,Office Chair,2,7500,0.05,14250.0,Small Business
+10862,2025-08-30,North,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+10863,2025-07-20,South,Clothing,Jacket,2,3200,0.1,5760.0,Small Business
+10864,2025-06-20,South,Clothing,Jeans,6,2200,0.05,12540.0,Small Business
+10865,2025-12-24,West,Electronics,Smartwatch,3,9000,0.0,27000.0,Consumer
+10866,2025-04-29,South,Clothing,T-Shirt,8,800,0.1,5760.0,Consumer
+10867,2025-12-25,East,Stationery,Pen Set,7,400,0.0,2800.0,Corporate
+10868,2025-09-01,North,Clothing,T-Shirt,1,800,0.0,800.0,Corporate
+10869,2025-06-28,South,Clothing,T-Shirt,3,800,0.05,2280.0,Small Business
+10870,2025-10-12,North,Electronics,Smartwatch,2,9000,0.05,17100.0,Corporate
+10871,2025-11-14,South,Clothing,T-Shirt,7,800,0.0,5600.0,Small Business
+10872,2025-06-24,South,Furniture,Desk,7,12000,0.0,84000.0,Small Business
+10873,2025-12-22,South,Clothing,T-Shirt,6,800,0.15,4080.0,Consumer
+10874,2025-11-02,West,Electronics,Smartwatch,2,9000,0.15,15300.0,Corporate
+10875,2025-07-27,North,Electronics,Smartwatch,3,9000,0.05,25650.0,Small Business
+10876,2025-11-27,North,Electronics,Smartwatch,6,9000,0.1,48600.0,Consumer
+10877,2025-12-05,South,Furniture,Office Chair,1,7500,0.0,7500.0,Corporate
+10878,2025-04-16,East,Stationery,Pen Set,8,400,0.0,3200.0,Corporate
+10879,2025-10-26,North,Stationery,Pen Set,6,400,0.0,2400.0,Small Business
+10880,2025-07-09,North,Clothing,Jacket,5,3200,0.0,16000.0,Consumer
+10881,2025-05-01,West,Stationery,Notebook,5,150,0.0,750.0,Small Business
+10882,2025-07-27,West,Clothing,Jeans,6,2200,0.1,11880.0,Corporate
+10883,2025-03-13,South,Furniture,Bookshelf,3,6000,0.1,16200.0,Small Business
+10884,2025-05-28,South,Clothing,T-Shirt,7,800,0.0,5600.0,Consumer
+10885,2025-09-07,West,Electronics,Laptop,1,55000,0.0,55000.0,Consumer
+10886,2025-12-23,West,Electronics,Headphones,7,3500,0.1,22050.0,Small Business
+10887,2025-08-19,West,Furniture,Desk,7,12000,0.15,71400.0,Corporate
+10888,2025-01-04,West,Furniture,Office Chair,7,7500,0.15,44625.0,Small Business
+10889,2025-10-07,East,Furniture,Bookshelf,5,6000,0.1,27000.0,Consumer
+10890,2025-10-25,West,Electronics,Smartwatch,6,9000,0.0,54000.0,Small Business
+10891,2025-09-22,North,Electronics,Headphones,5,3500,0.1,15750.0,Small Business
+10892,2025-12-17,East,Electronics,Headphones,8,3500,0.0,28000.0,Small Business
+10893,2025-08-21,West,Electronics,Smartphone,1,28000,0.1,25200.0,Small Business
+10894,2025-05-29,South,Stationery,Pen Set,6,400,0.05,2280.0,Consumer
+10895,2025-11-19,West,Stationery,Planner,5,650,0.0,3250.0,Small Business
+10896,2025-11-16,North,Furniture,Bookshelf,1,6000,0.05,5700.0,Corporate
+10897,2025-02-09,East,Clothing,Jacket,3,3200,0.15,8160.0,Corporate
+10898,2025-05-12,North,Furniture,Bookshelf,5,6000,0.05,28500.0,Small Business
+10899,2025-07-09,South,Electronics,Headphones,3,3500,0.1,9450.0,Corporate
+10900,2025-01-17,East,Furniture,Desk,3,12000,0.15,30600.0,Consumer
+10901,2025-07-31,West,Furniture,Bookshelf,3,6000,0.1,16200.0,Consumer
+10902,2025-10-23,East,Clothing,Jeans,3,2200,0.0,6600.0,Consumer
+10903,2025-08-26,West,Stationery,Notebook,1,150,0.0,150.0,Corporate
+10904,2025-12-16,West,Stationery,Pen Set,4,400,0.1,1440.0,Corporate
+10905,2025-05-28,West,Stationery,Notebook,7,150,0.0,1050.0,Corporate
+10906,2025-09-30,East,Stationery,Planner,1,650,0.0,650.0,Corporate
+10907,2025-02-20,East,Stationery,Pen Set,5,400,0.05,1900.0,Small Business
+10908,2025-04-10,East,Clothing,T-Shirt,4,800,0.15,2720.0,Small Business
+10909,2025-02-04,North,Furniture,Desk,1,12000,0.0,12000.0,Corporate
+10910,2025-04-23,East,Electronics,Laptop,8,55000,0.05,418000.0,Corporate
+10911,2025-02-17,North,Furniture,Office Chair,1,7500,0.15,6375.0,Small Business
+10912,2025-02-14,South,Furniture,Bookshelf,2,6000,0.0,12000.0,Corporate
+10913,2025-05-31,West,Furniture,Office Chair,3,7500,0.05,21375.0,Small Business
+10914,2025-12-21,East,Electronics,Smartwatch,5,9000,0.1,40500.0,Corporate
+10915,2025-07-15,West,Furniture,Office Chair,5,7500,0.0,37500.0,Corporate
+10916,2025-08-14,North,Electronics,Smartphone,5,28000,0.0,140000.0,Corporate
+10917,2025-11-27,West,Furniture,Bookshelf,7,6000,0.0,42000.0,Consumer
+10918,2025-11-11,North,Furniture,Bookshelf,7,6000,0.0,42000.0,Corporate
+10919,2025-02-06,East,Stationery,Notebook,1,150,0.0,150.0,Corporate
+10920,2025-01-20,West,Electronics,Smartwatch,3,9000,0.0,27000.0,Corporate
+10921,2025-10-22,North,Furniture,Bookshelf,6,6000,0.1,32400.0,Small Business
+10922,2025-02-05,South,Clothing,T-Shirt,7,800,0.1,5040.0,Consumer
+10923,2025-10-18,East,Clothing,Jeans,8,2200,0.0,17600.0,Corporate
+10924,2025-07-07,East,Stationery,Pen Set,1,400,0.0,400.0,Consumer
+10925,2025-10-11,North,Clothing,T-Shirt,4,800,0.0,3200.0,Corporate
+10926,2025-11-19,East,Furniture,Desk,7,12000,0.0,84000.0,Corporate
+10927,2025-01-19,South,Electronics,Smartwatch,4,9000,0.0,36000.0,Consumer
+10928,2025-10-04,East,Furniture,Desk,7,12000,0.0,84000.0,Corporate
+10929,2025-01-29,East,Clothing,Jacket,1,3200,0.05,3040.0,Small Business
+10930,2025-12-01,West,Electronics,Smartwatch,2,9000,0.0,18000.0,Small Business
+10931,2025-01-19,South,Furniture,Bookshelf,4,6000,0.0,24000.0,Corporate
+10932,2025-12-26,South,Electronics,Smartwatch,1,9000,0.0,9000.0,Consumer
+10933,2025-02-19,West,Furniture,Bookshelf,1,6000,0.05,5700.0,Small Business
+10934,2025-02-28,West,Furniture,Bookshelf,2,6000,0.0,12000.0,Small Business
+10935,2025-06-22,West,Furniture,Office Chair,4,7500,0.1,27000.0,Corporate
+10936,2025-01-24,South,Electronics,Headphones,6,3500,0.0,21000.0,Corporate
+10937,2025-08-01,South,Electronics,Laptop,5,55000,0.0,275000.0,Small Business
+10938,2025-05-05,North,Stationery,Planner,3,650,0.1,1755.0,Consumer
+10939,2025-09-07,North,Electronics,Smartwatch,3,9000,0.0,27000.0,Consumer
+10940,2025-05-26,West,Electronics,Headphones,2,3500,0.15,5950.0,Small Business
+10941,2025-03-15,East,Clothing,Jeans,3,2200,0.0,6600.0,Small Business
+10942,2025-11-09,North,Clothing,T-Shirt,4,800,0.0,3200.0,Small Business
+10943,2025-02-15,East,Furniture,Bookshelf,8,6000,0.15,40800.0,Corporate
+10944,2025-03-02,North,Clothing,Jacket,4,3200,0.0,12800.0,Small Business
+10945,2025-11-17,South,Stationery,Planner,4,650,0.1,2340.0,Corporate
+10946,2025-12-17,West,Electronics,Headphones,2,3500,0.0,7000.0,Corporate
+10947,2025-11-27,East,Furniture,Office Chair,1,7500,0.0,7500.0,Corporate
+10948,2025-11-12,West,Furniture,Desk,5,12000,0.05,57000.0,Consumer
+10949,2025-01-15,West,Electronics,Laptop,3,55000,0.0,165000.0,Small Business
+10950,2025-10-31,East,Electronics,Laptop,4,55000,0.1,198000.0,Corporate
+10951,2025-02-26,East,Furniture,Bookshelf,6,6000,0.0,36000.0,Consumer
+10952,2025-07-12,South,Electronics,Headphones,7,3500,0.0,24500.0,Consumer
+10953,2025-08-12,South,Clothing,Jeans,8,2200,0.0,17600.0,Consumer
+10954,2025-03-11,West,Clothing,Jacket,7,3200,0.05,21280.0,Small Business
+10955,2025-04-14,East,Furniture,Bookshelf,6,6000,0.05,34200.0,Consumer
+10956,2025-02-26,West,Electronics,Laptop,5,55000,0.0,275000.0,Corporate
+10957,2025-06-01,South,Clothing,Jacket,6,3200,0.0,19200.0,Small Business
+10958,2025-07-30,West,Furniture,Bookshelf,4,6000,0.0,24000.0,Consumer
+10959,2025-08-08,South,Clothing,T-Shirt,5,800,0.0,4000.0,Consumer
+10960,2025-03-18,North,Stationery,Pen Set,4,400,0.15,1360.0,Corporate
+10961,2025-01-18,West,Electronics,Laptop,8,55000,0.15,374000.0,Small Business
+10962,2025-09-11,South,Clothing,T-Shirt,2,800,0.1,1440.0,Consumer
+10963,2025-07-03,East,Electronics,Smartwatch,4,9000,0.0,36000.0,Consumer
+10964,2025-03-24,West,Electronics,Laptop,8,55000,0.05,418000.0,Small Business
+10965,2025-12-27,West,Electronics,Smartwatch,8,9000,0.0,72000.0,Consumer
+10966,2025-11-18,North,Stationery,Planner,8,650,0.0,5200.0,Corporate
+10967,2025-08-07,East,Stationery,Planner,1,650,0.05,617.5,Small Business
+10968,2025-06-21,North,Furniture,Bookshelf,2,6000,0.15,10200.0,Small Business
+10969,2025-07-07,West,Stationery,Notebook,2,150,0.1,270.0,Small Business
+10970,2025-11-28,North,Electronics,Smartphone,6,28000,0.0,168000.0,Small Business
+10971,2025-10-04,North,Furniture,Office Chair,6,7500,0.0,45000.0,Small Business
+10972,2025-06-14,East,Clothing,Jeans,4,2200,0.0,8800.0,Corporate
+10973,2025-07-10,East,Clothing,T-Shirt,1,800,0.0,800.0,Corporate
+10974,2025-12-30,East,Clothing,Jeans,2,2200,0.1,3960.0,Corporate
+10975,2025-08-23,North,Stationery,Planner,2,650,0.0,1300.0,Consumer
+10976,2025-02-25,South,Clothing,Jacket,5,3200,0.0,16000.0,Corporate
+10977,2025-04-15,North,Electronics,Headphones,8,3500,0.0,28000.0,Corporate
+10978,2025-06-27,West,Clothing,Jeans,3,2200,0.1,5940.0,Corporate
+10979,2025-01-12,South,Electronics,Smartphone,4,28000,0.0,112000.0,Small Business
+10980,2025-09-06,West,Stationery,Pen Set,6,400,0.05,2280.0,Corporate
+10981,2025-03-29,East,Stationery,Planner,3,650,0.05,1852.5,Consumer
+10982,2025-03-17,East,Clothing,T-Shirt,5,800,0.0,4000.0,Corporate
+10983,2025-05-27,South,Clothing,Jacket,3,3200,0.15,8160.0,Consumer
+10984,2025-01-22,East,Furniture,Office Chair,4,7500,0.0,30000.0,Small Business
+10985,2025-04-05,South,Furniture,Desk,5,12000,0.05,57000.0,Small Business
+10986,2025-07-10,West,Electronics,Smartphone,6,28000,0.0,168000.0,Small Business
+10987,2025-01-13,West,Furniture,Bookshelf,5,6000,0.0,30000.0,Corporate
+10988,2025-01-03,East,Furniture,Desk,6,12000,0.0,72000.0,Small Business
+10989,2025-12-08,South,Stationery,Pen Set,5,400,0.15,1700.0,Small Business
+10990,2025-01-21,South,Clothing,T-Shirt,2,800,0.1,1440.0,Small Business
+10991,2025-11-13,South,Electronics,Smartphone,1,28000,0.1,25200.0,Corporate
+10992,2025-11-08,South,Stationery,Notebook,6,150,0.0,900.0,Small Business
+10993,2025-02-12,West,Furniture,Desk,4,12000,0.0,48000.0,Small Business
+10994,2025-06-12,North,Electronics,Smartwatch,4,9000,0.1,32400.0,Small Business
+10995,2025-07-09,West,Stationery,Pen Set,3,400,0.1,1080.0,Corporate
+10996,2025-06-07,West,Electronics,Smartphone,6,28000,0.05,159600.0,Small Business
+10997,2025-08-15,East,Electronics,Headphones,8,3500,0.1,25200.0,Consumer
+10998,2025-10-28,North,Clothing,Jeans,7,2200,0.0,15400.0,Consumer
+10999,2025-06-21,North,Furniture,Desk,8,12000,0.15,81600.0,Small Business
+11000,2025-11-24,East,Clothing,Jacket,1,3200,0.1,2880.0,Corporate
+11001,2025-03-12,South,Furniture,Bookshelf,8,6000,0.15,40800.0,Consumer
+11002,2025-06-04,East,Clothing,T-Shirt,8,800,0.0,6400.0,Corporate
+11003,2025-03-20,East,Clothing,Jacket,1,3200,0.0,3200.0,Corporate
+11004,2025-04-02,West,Clothing,Jacket,5,3200,0.1,14400.0,Small Business
+11005,2025-09-10,North,Furniture,Office Chair,2,7500,0.05,14250.0,Small Business
+11006,2025-08-12,East,Stationery,Planner,8,650,0.15,4420.0,Small Business
+11007,2025-09-20,North,Clothing,Jeans,2,2200,0.05,4180.0,Corporate
+11008,2025-06-13,West,Furniture,Bookshelf,1,6000,0.0,6000.0,Small Business
+11009,2025-05-20,East,Furniture,Desk,3,12000,0.0,36000.0,Corporate
+11010,2025-09-29,North,Stationery,Notebook,5,150,0.05,712.5,Small Business
+11011,2025-11-03,South,Furniture,Bookshelf,3,6000,0.0,18000.0,Small Business
+11012,2025-12-17,East,Stationery,Pen Set,5,400,0.05,1900.0,Consumer
+11013,2025-09-23,East,Stationery,Notebook,1,150,0.0,150.0,Corporate
+11014,2025-02-22,South,Clothing,T-Shirt,6,800,0.0,4800.0,Consumer
+11015,2025-08-24,North,Furniture,Office Chair,2,7500,0.1,13500.0,Consumer
+11016,2025-06-09,East,Furniture,Office Chair,8,7500,0.05,57000.0,Consumer
+11017,2025-12-30,East,Clothing,Jeans,6,2200,0.0,13200.0,Consumer
+11018,2025-12-19,South,Electronics,Headphones,3,3500,0.0,10500.0,Corporate
+11019,2025-08-06,North,Furniture,Office Chair,3,7500,0.0,22500.0,Consumer
+11020,2025-04-11,North,Electronics,Smartwatch,7,9000,0.0,63000.0,Consumer
+11021,2025-01-23,North,Electronics,Smartwatch,2,9000,0.05,17100.0,Corporate
+11022,2025-04-16,South,Electronics,Laptop,2,55000,0.15,93500.0,Consumer
+11023,2025-05-23,East,Stationery,Notebook,2,150,0.0,300.0,Corporate
+11024,2025-10-19,North,Furniture,Bookshelf,4,6000,0.15,20400.0,Consumer
+11025,2025-03-29,North,Electronics,Headphones,4,3500,0.05,13300.0,Small Business
+11026,2025-12-24,South,Electronics,Headphones,8,3500,0.05,26600.0,Corporate
+11027,2025-08-06,South,Electronics,Headphones,6,3500,0.1,18900.0,Small Business
+11028,2025-03-05,West,Furniture,Desk,2,12000,0.05,22800.0,Consumer
+11029,2025-10-13,North,Furniture,Desk,6,12000,0.05,68400.0,Consumer
+11030,2025-05-26,West,Stationery,Pen Set,2,400,0.1,720.0,Small Business
+11031,2025-10-11,West,Stationery,Planner,8,650,0.0,5200.0,Corporate
+11032,2025-12-14,East,Clothing,Jacket,2,3200,0.1,5760.0,Consumer
+11033,2025-08-13,North,Electronics,Smartwatch,2,9000,0.1,16200.0,Consumer
+11034,2025-02-22,South,Furniture,Desk,7,12000,0.15,71400.0,Consumer
+11035,2025-11-01,West,Stationery,Notebook,6,150,0.0,900.0,Consumer
+11036,2025-10-25,East,Furniture,Desk,8,12000,0.05,91200.0,Small Business
+11037,2025-07-27,West,Clothing,T-Shirt,8,800,0.15,5440.0,Small Business
+11038,2025-03-04,East,Stationery,Notebook,8,150,0.0,1200.0,Corporate
+11039,2025-02-20,North,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+11040,2025-07-15,East,Clothing,Jeans,1,2200,0.0,2200.0,Consumer
+11041,2025-12-05,West,Stationery,Planner,2,650,0.0,1300.0,Corporate
+11042,2025-09-16,East,Furniture,Desk,8,12000,0.1,86400.0,Small Business
+11043,2025-08-09,North,Stationery,Planner,1,650,0.0,650.0,Corporate
+11044,2025-08-24,North,Clothing,T-Shirt,7,800,0.1,5040.0,Consumer
+11045,2025-09-09,West,Furniture,Bookshelf,5,6000,0.0,30000.0,Consumer
+11046,2025-02-26,West,Stationery,Planner,7,650,0.1,4095.0,Small Business
+11047,2025-01-29,West,Clothing,T-Shirt,3,800,0.15,2040.0,Corporate
+11048,2025-12-13,East,Clothing,Jeans,7,2200,0.15,13090.0,Corporate
+11049,2025-01-24,South,Stationery,Notebook,1,150,0.15,127.5,Corporate
+11050,2025-07-14,North,Stationery,Planner,1,650,0.05,617.5,Corporate
+11051,2025-01-29,South,Stationery,Pen Set,7,400,0.05,2660.0,Consumer
+11052,2025-02-13,North,Furniture,Bookshelf,5,6000,0.15,25500.0,Corporate
+11053,2025-10-03,East,Electronics,Smartphone,3,28000,0.0,84000.0,Consumer
+11054,2025-09-21,West,Clothing,Jeans,7,2200,0.15,13090.0,Corporate
+11055,2025-07-13,West,Electronics,Smartwatch,1,9000,0.05,8550.0,Corporate
+11056,2025-06-22,West,Electronics,Smartwatch,2,9000,0.0,18000.0,Small Business
+11057,2025-08-12,South,Stationery,Notebook,5,150,0.05,712.5,Corporate
+11058,2025-01-25,East,Electronics,Headphones,5,3500,0.05,16625.0,Small Business
+11059,2025-02-18,East,Clothing,Jacket,2,3200,0.15,5440.0,Corporate
+11060,2025-06-27,North,Electronics,Smartwatch,7,9000,0.0,63000.0,Small Business
+11061,2025-12-06,East,Stationery,Planner,5,650,0.1,2925.0,Consumer
+11062,2025-09-21,West,Clothing,T-Shirt,5,800,0.15,3400.0,Small Business
+11063,2025-09-13,South,Furniture,Office Chair,3,7500,0.15,19125.0,Small Business
+11064,2025-11-17,North,Clothing,T-Shirt,7,800,0.15,4760.0,Small Business
+11065,2025-05-04,South,Furniture,Desk,8,12000,0.0,96000.0,Small Business
+11066,2025-02-02,South,Stationery,Pen Set,7,400,0.05,2660.0,Corporate
+11067,2025-12-18,South,Stationery,Pen Set,3,400,0.05,1140.0,Corporate
+11068,2025-01-15,South,Furniture,Office Chair,3,7500,0.0,22500.0,Corporate
+11069,2025-11-28,North,Clothing,T-Shirt,7,800,0.1,5040.0,Consumer
+11070,2025-05-13,East,Furniture,Desk,3,12000,0.0,36000.0,Small Business
+11071,2025-01-11,North,Furniture,Bookshelf,1,6000,0.1,5400.0,Consumer
+11072,2025-07-28,East,Stationery,Planner,5,650,0.0,3250.0,Small Business
+11073,2025-02-27,North,Electronics,Smartwatch,3,9000,0.0,27000.0,Small Business
+11074,2025-11-04,North,Stationery,Pen Set,2,400,0.0,800.0,Corporate
+11075,2025-08-05,South,Stationery,Planner,7,650,0.0,4550.0,Consumer
+11076,2025-08-14,West,Electronics,Headphones,4,3500,0.05,13300.0,Corporate
+11077,2025-06-12,West,Electronics,Smartwatch,6,9000,0.0,54000.0,Corporate
+11078,2025-09-01,East,Furniture,Desk,3,12000,0.05,34200.0,Corporate
+11079,2025-05-10,West,Electronics,Laptop,1,55000,0.0,55000.0,Corporate
+11080,2025-05-02,West,Stationery,Planner,2,650,0.15,1105.0,Corporate
+11081,2025-02-16,South,Electronics,Smartwatch,5,9000,0.05,42750.0,Corporate
+11082,2025-11-26,West,Furniture,Office Chair,8,7500,0.05,57000.0,Consumer
+11083,2025-07-31,East,Stationery,Notebook,8,150,0.1,1080.0,Small Business
+11084,2025-09-17,North,Clothing,Jacket,3,3200,0.05,9120.0,Corporate
+11085,2025-12-22,North,Clothing,Jeans,6,2200,0.1,11880.0,Consumer
+11086,2025-01-02,West,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+11087,2025-03-22,South,Stationery,Pen Set,2,400,0.0,800.0,Small Business
+11088,2025-08-20,West,Furniture,Bookshelf,7,6000,0.05,39900.0,Small Business
+11089,2025-06-17,East,Furniture,Desk,3,12000,0.15,30600.0,Consumer
+11090,2025-07-21,West,Electronics,Smartwatch,6,9000,0.0,54000.0,Small Business
+11091,2025-11-28,South,Furniture,Office Chair,1,7500,0.15,6375.0,Consumer
+11092,2025-01-26,West,Clothing,Jacket,5,3200,0.0,16000.0,Small Business
+11093,2025-02-15,East,Clothing,Jeans,5,2200,0.0,11000.0,Consumer
+11094,2025-12-11,West,Electronics,Laptop,7,55000,0.1,346500.0,Consumer
+11095,2025-05-17,East,Furniture,Bookshelf,4,6000,0.0,24000.0,Small Business
+11096,2025-04-16,South,Clothing,T-Shirt,3,800,0.1,2160.0,Corporate
+11097,2025-03-16,North,Furniture,Desk,3,12000,0.1,32400.0,Corporate
+11098,2025-07-09,West,Stationery,Notebook,8,150,0.0,1200.0,Consumer
+11099,2025-12-21,West,Electronics,Smartwatch,3,9000,0.05,25650.0,Small Business
+11100,2025-11-02,East,Furniture,Bookshelf,7,6000,0.1,37800.0,Consumer
+11101,2025-05-01,West,Electronics,Laptop,1,55000,0.05,52250.0,Corporate
+11102,2025-11-14,West,Electronics,Laptop,5,55000,0.15,233750.0,Corporate
+11103,2025-10-14,North,Clothing,Jeans,6,2200,0.0,13200.0,Small Business
+11104,2025-09-10,East,Furniture,Desk,3,12000,0.15,30600.0,Corporate
+11105,2025-08-10,South,Furniture,Office Chair,6,7500,0.15,38250.0,Corporate
+11106,2025-09-13,East,Electronics,Smartphone,1,28000,0.0,28000.0,Small Business
+11107,2025-11-10,East,Stationery,Pen Set,5,400,0.05,1900.0,Small Business
+11108,2025-09-09,South,Stationery,Pen Set,3,400,0.05,1140.0,Small Business
+11109,2025-01-28,South,Clothing,Jacket,4,3200,0.0,12800.0,Consumer
+11110,2025-12-28,West,Electronics,Smartwatch,5,9000,0.0,45000.0,Corporate
+11111,2025-07-02,West,Electronics,Smartwatch,1,9000,0.1,8100.0,Corporate
+11112,2025-06-28,North,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+11113,2025-05-20,South,Stationery,Notebook,3,150,0.15,382.5,Small Business
+11114,2025-05-07,West,Electronics,Headphones,7,3500,0.0,24500.0,Small Business
+11115,2025-12-15,North,Electronics,Smartphone,1,28000,0.05,26600.0,Corporate
+11116,2025-03-20,North,Stationery,Planner,2,650,0.05,1235.0,Consumer
+11117,2025-11-18,East,Clothing,Jeans,8,2200,0.1,15840.0,Small Business
+11118,2025-08-20,East,Electronics,Smartphone,1,28000,0.15,23800.0,Small Business
+11119,2025-06-15,North,Furniture,Office Chair,1,7500,0.05,7125.0,Small Business
+11120,2025-05-11,South,Electronics,Smartwatch,2,9000,0.1,16200.0,Consumer
+11121,2025-03-25,West,Clothing,Jacket,1,3200,0.0,3200.0,Corporate
+11122,2025-06-02,West,Stationery,Planner,3,650,0.0,1950.0,Corporate
+11123,2025-12-07,North,Stationery,Planner,3,650,0.05,1852.5,Corporate
+11124,2025-09-01,East,Furniture,Desk,8,12000,0.1,86400.0,Small Business
+11125,2025-11-11,South,Clothing,Jacket,7,3200,0.05,21280.0,Corporate
+11126,2025-06-24,West,Clothing,Jacket,1,3200,0.15,2720.0,Small Business
+11127,2025-09-27,North,Furniture,Bookshelf,3,6000,0.1,16200.0,Corporate
+11128,2025-06-03,South,Clothing,T-Shirt,2,800,0.1,1440.0,Consumer
+11129,2025-10-19,North,Stationery,Notebook,7,150,0.05,997.5,Small Business
+11130,2025-08-06,West,Electronics,Laptop,2,55000,0.15,93500.0,Consumer
+11131,2025-05-11,North,Clothing,Jeans,5,2200,0.05,10450.0,Small Business
+11132,2025-04-04,West,Electronics,Laptop,8,55000,0.0,440000.0,Consumer
+11133,2025-10-28,West,Electronics,Smartwatch,5,9000,0.05,42750.0,Small Business
+11134,2025-04-06,South,Clothing,Jeans,5,2200,0.05,10450.0,Consumer
+11135,2025-10-01,North,Electronics,Smartphone,2,28000,0.1,50400.0,Consumer
+11136,2025-12-02,West,Clothing,Jacket,1,3200,0.0,3200.0,Corporate
+11137,2025-11-13,East,Clothing,Jeans,8,2200,0.05,16720.0,Small Business
+11138,2025-03-11,North,Clothing,T-Shirt,2,800,0.0,1600.0,Consumer
+11139,2025-04-18,West,Electronics,Laptop,4,55000,0.0,220000.0,Small Business
+11140,2025-11-17,South,Furniture,Bookshelf,4,6000,0.1,21600.0,Consumer
+11141,2025-08-05,North,Stationery,Pen Set,3,400,0.1,1080.0,Consumer
+11142,2025-08-30,North,Furniture,Office Chair,8,7500,0.1,54000.0,Corporate
+11143,2025-07-20,North,Furniture,Office Chair,5,7500,0.15,31875.0,Corporate
+11144,2025-09-11,East,Electronics,Laptop,7,55000,0.1,346500.0,Consumer
+11145,2025-10-30,West,Clothing,T-Shirt,8,800,0.15,5440.0,Consumer
+11146,2025-06-11,North,Electronics,Laptop,7,55000,0.15,327250.0,Corporate
+11147,2025-11-15,East,Clothing,T-Shirt,2,800,0.1,1440.0,Corporate
+11148,2025-04-09,West,Clothing,Jacket,3,3200,0.05,9120.0,Corporate
+11149,2025-12-17,East,Clothing,Jacket,4,3200,0.15,10880.0,Small Business
+11150,2025-08-02,East,Clothing,Jacket,5,3200,0.1,14400.0,Corporate
+11151,2025-12-20,North,Furniture,Bookshelf,4,6000,0.05,22800.0,Small Business
+11152,2025-03-22,West,Clothing,Jacket,3,3200,0.0,9600.0,Consumer
+11153,2025-04-18,North,Clothing,T-Shirt,5,800,0.0,4000.0,Consumer
+11154,2025-03-31,North,Stationery,Pen Set,6,400,0.0,2400.0,Consumer
+11155,2025-04-27,North,Stationery,Pen Set,2,400,0.15,680.0,Small Business
+11156,2025-07-01,North,Furniture,Desk,5,12000,0.05,57000.0,Small Business
+11157,2025-08-13,West,Stationery,Notebook,2,150,0.0,300.0,Consumer
+11158,2025-02-23,South,Electronics,Laptop,1,55000,0.15,46750.0,Small Business
+11159,2025-05-30,West,Electronics,Headphones,6,3500,0.0,21000.0,Small Business
+11160,2025-11-28,East,Clothing,Jeans,2,2200,0.0,4400.0,Corporate
+11161,2025-08-01,North,Furniture,Office Chair,4,7500,0.1,27000.0,Consumer
+11162,2025-03-29,North,Clothing,T-Shirt,5,800,0.15,3400.0,Corporate
+11163,2025-11-19,South,Stationery,Planner,7,650,0.05,4322.5,Consumer
+11164,2025-07-31,West,Clothing,Jacket,3,3200,0.1,8640.0,Corporate
+11165,2025-01-06,North,Stationery,Notebook,8,150,0.0,1200.0,Consumer
+11166,2025-08-11,North,Stationery,Pen Set,7,400,0.0,2800.0,Corporate
+11167,2025-06-01,West,Electronics,Headphones,1,3500,0.15,2975.0,Corporate
+11168,2025-01-05,East,Stationery,Planner,6,650,0.05,3705.0,Small Business
+11169,2025-11-26,South,Furniture,Bookshelf,7,6000,0.1,37800.0,Small Business
+11170,2025-04-12,East,Clothing,Jeans,6,2200,0.1,11880.0,Consumer
+11171,2025-09-24,East,Electronics,Smartphone,7,28000,0.0,196000.0,Consumer
+11172,2025-01-12,North,Electronics,Smartphone,6,28000,0.0,168000.0,Small Business
+11173,2025-09-16,North,Stationery,Notebook,5,150,0.1,675.0,Small Business
+11174,2025-07-01,North,Electronics,Smartphone,5,28000,0.15,119000.0,Consumer
+11175,2025-01-03,West,Electronics,Smartwatch,5,9000,0.15,38250.0,Corporate
+11176,2025-06-03,East,Furniture,Bookshelf,4,6000,0.05,22800.0,Small Business
+11177,2025-05-07,North,Furniture,Bookshelf,7,6000,0.15,35700.0,Corporate
+11178,2025-03-17,West,Furniture,Desk,8,12000,0.0,96000.0,Corporate
+11179,2025-03-08,West,Electronics,Laptop,1,55000,0.1,49500.0,Consumer
+11180,2025-07-26,West,Clothing,Jacket,6,3200,0.15,16320.0,Corporate
+11181,2025-12-19,West,Clothing,Jeans,7,2200,0.1,13860.0,Small Business
+11182,2025-03-07,West,Clothing,Jacket,3,3200,0.15,8160.0,Small Business
+11183,2025-08-22,West,Clothing,Jacket,2,3200,0.0,6400.0,Consumer
+11184,2025-11-05,West,Furniture,Bookshelf,6,6000,0.0,36000.0,Consumer
+11185,2025-09-25,South,Electronics,Smartphone,5,28000,0.0,140000.0,Consumer
+11186,2025-05-31,West,Stationery,Pen Set,6,400,0.05,2280.0,Consumer
+11187,2025-06-06,East,Furniture,Office Chair,7,7500,0.0,52500.0,Consumer
+11188,2025-03-04,East,Furniture,Bookshelf,8,6000,0.0,48000.0,Consumer
+11189,2025-06-08,West,Electronics,Smartwatch,8,9000,0.15,61200.0,Corporate
+11190,2025-09-16,West,Clothing,T-Shirt,3,800,0.0,2400.0,Corporate
+11191,2025-11-16,West,Clothing,Jacket,6,3200,0.0,19200.0,Corporate
+11192,2025-01-24,West,Furniture,Desk,6,12000,0.15,61200.0,Small Business
+11193,2025-12-29,North,Stationery,Planner,2,650,0.0,1300.0,Small Business
+11194,2025-02-13,South,Stationery,Planner,2,650,0.15,1105.0,Small Business
+11195,2025-01-10,North,Electronics,Headphones,8,3500,0.15,23800.0,Small Business
+11196,2025-05-06,West,Furniture,Office Chair,5,7500,0.0,37500.0,Consumer
+11197,2025-01-12,East,Stationery,Pen Set,1,400,0.1,360.0,Corporate
+11198,2025-06-12,West,Furniture,Desk,1,12000,0.15,10200.0,Corporate
+11199,2025-03-28,East,Electronics,Laptop,2,55000,0.15,93500.0,Consumer
+11200,2025-06-07,West,Furniture,Desk,2,12000,0.0,24000.0,Small Business
