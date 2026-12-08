@@ -69,6 +69,7 @@ if st.button("Ask", type="primary") or chosen:
                     plot = df.set_index(chart["x"])[chart["y"]]
                     (st.line_chart if chart["type"] == "line" else st.bar_chart)(plot)
                 st.dataframe(df, use_container_width=True)
+                                st.download_button("Download CSV", df.to_csv(index=False), "results.csv", "text/csv")
             if res.get("sql"):
                 with st.expander("Generated SQL"):
                     st.code(res["sql"], language="sql")
